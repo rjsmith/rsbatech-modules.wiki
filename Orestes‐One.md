@@ -8,7 +8,26 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 * Electra-One preset user guide
 
-## Workflows
+## Getting Started & Performance
+
+Basic E1 / O1 usage, main E1 performance controls
+ 
+## Mapping Workflows
+
+Typical mapping workflows, in approximate order of increasing complexity and sophistication
+
+* Map a small number of performance parameters for one Rack patch only
+* Use pre-mapped module mappings from the Orestes-One factory library
+* Auto-map all modules in a Rack patch that are not already included in the Orestes-One mapping library
+* Auto-map a single module
+* Manually map a single module (or edit an existing module map), save in the mapping library
+* Manage the mapping library loaded into the O1:
+  * Import mappings from other O1 mapping library JSON files (or the O1 factory library)
+  * Select a different O1 mapping library file
+  * Delete all mappings from the current loaded library file for a given plugin
+  * Export all mappings from the current loaded library for a given plugin
+  * Delete the mapping of a single module from the current loaded library file
+etc
 
 
 
