@@ -18,6 +18,7 @@ Typical mapping workflows, in approximate order of increasing complexity and sop
 
 * Map a small number of performance parameters for one Rack patch only
 * Use pre-mapped module mappings from the Orestes-One factory library
+* Switch between a Rack patch - level mapping (e.g. some manually mapped Patchmaster modules) and individual module mappings
 * Auto-map all modules in a Rack patch that are not already included in the Orestes-One mapping library
 * Auto-map a single module
 * Manually map a single module (or edit an existing module map), save in the mapping library
