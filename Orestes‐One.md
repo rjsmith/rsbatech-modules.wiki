@@ -6,7 +6,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 * [Orestes-One module user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide)
 
-* Electra-One preset user guide
+* [Electra-One VCVRack preset user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-VCVRack-Preset-User-Guide)
 
 ## Getting Started & Performance
 
