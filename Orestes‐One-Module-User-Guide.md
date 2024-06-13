@@ -4,7 +4,7 @@ This is the user guide of the Orestes-One VCV Rack module.
 > Orestes-One is a customised version of the excellent [MIDI-CAT](https://library.vcvrack.com/Stoermelder-P1/MidiCat) module from stoermelder.  Please see the [MIDI-CAT documentation](https://github.com/stoermelder/vcvrack-packone/blob/v2/docs/MidiCat.md) for more details on its basic mapping operations, per-parameter settings and so on.  This guide focuses on the changes made on top of the MIDI-CAT module that makes it work with the [Electra-One](https://electra.one/) controller.
 
 > [!IMPORTANT]
-> A large proportion of Orestes-One code was directly copied from the Stoermelder plugin-one codebase. But please do not contact stoermelder for support of Orestes-One! Any issues or bugs in Orestes-One are absolutely the responsibility of RSBATechModules!
+> A large proportion of Orestes-One code was directly copied from the Stoermelder plugin-one codebase. Please do not contact stoermelder for support of Orestes-One.  Any issues or bugs in Orestes-One should be reported on this repo, thanks.
 
 ## Changes to MIDI-CAT features
 
