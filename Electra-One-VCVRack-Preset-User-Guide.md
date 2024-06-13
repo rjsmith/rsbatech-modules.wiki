@@ -2,6 +2,8 @@ User guide for the Electra One VCVRack preset. This is designed to work with the
 
 ## Pages 1 - 6
 
+![Page 1](https://github.com/rjsmith/rsbatech-modules/blob/main/images/E1VCVRackPresetModule.png?raw=true)
+
 Each Orestes-One parameter mapping list (for either rack - level, or individual module) can have up to **216** mapped parameters, spread over the first six pages of 36 controls each.
 
 When a new mapping is selected, the mapped E1 controls across the six pages shown the controlled VCVRack parameter label.  Unmapped E1 controls are hidden to tidy the screens up. You can only see the first 15 characters of each control label.
