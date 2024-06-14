@@ -46,7 +46,15 @@ The Recent Modules list shows the four most recent selected modules, to help qui
 
 The bottom right-hand E1 display info field shows the current top left-hand window position in the module selection grid. For example "r=5/8,c=1/49" means: The 6x5 window starts on the 5th row of the select grid, and the first column.  There are 8 rows in total, and up to 49 columns (ie. one of the rows has 49 modules on it). 
 
+Multi-tap pot actions available in Page 12:
 
+The E1 VCVRack preset implements extra functions by tapping different combinations of the 12 E1 pots (numbered 1 - 6 left to right on the top row, 7 - 12 on the bottom row):
+
+| Pots  | Action |
+| ------------- | ------------- |
+| Single tap pots 7,8,9 together  | Navigates to Page 1  |
+| Single tap pots 1,2,7 together | Switches to the Orestes-One "Rack mapping" |
+| Single tap pots 5,6,12 together | Remotely sets Orestes-One to "Apply" mode - click on a module in VCVRack to switch the mapping to it |
 
 
 ## Pages 7 - 11
