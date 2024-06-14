@@ -32,7 +32,21 @@ The E1 VCVRack preset implements extra functions by tapping different combinatio
 
 ** Use the standard E1 page switch button to switch to control pages 5 & 6.
 
-## Page 12 Module Grid Selection
+## Page 12 Module Selection Grid
+
+![Module Selection Grid](https://github.com/rjsmith/rsbatech-modules/blob/main/images/E1VCVRackPresetModuleGrid2.png?raw=true)
+
+Page 12 of the VCVRack preset presents a list of all known mapped modules (as stored in the current Orestes-One mapping library) in the current rack patch.  The modules are shown in a grid in their correct row order, and in the correct left to right column order. If the mapping library has a mapping for every module in the patch, then the displayed grid will include all those modules, in a 6 x 5 visible window.
+
+Pressing a module button will load the mapping for that module in Orestes-One, and jump back to Page 1 with the first page of mapped controls ready to be played with.
+
+The 6x5 window can be moved across the grid up and down and left to right using the grid navigation sliders in the bottom right-hand corner (use pots 11 & 12). 
+
+The Recent Modules list shows the four most recent selected modules, to help quickly jump to those directly.
+
+The bottom right-hand E1 display info field shows the current top left-hand window position in the module selection grid. For example "r=5/8,c=1/49" means: The 6x5 window starts on the 5th row of the select grid, and the first column.  There are 8 rows in total, and up to 49 columns (ie. one of the rows has 49 modules on it). 
+
+
 
 
 ## Pages 7 - 11
