@@ -8,7 +8,7 @@ When a VCVRack patch is opened with an active Orestes-One module, or you add an 
 
 If versions match, the warning disappears, and Pages 1-6 will show the current loaded mapped parameters in the Orestes-One plugin (if any).
 
-If versions do not match, the warning turns red and shows "Incompatible Orestes_one v<version>!". The E1 preset will continue polling.
+If versions do not match, the warning turns red and shows "Incompatible Orestes-One v<version>!". The E1 preset will continue polling.
 
 ## Pages 1 - 6
 
