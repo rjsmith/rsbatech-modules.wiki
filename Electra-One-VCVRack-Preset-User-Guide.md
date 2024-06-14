@@ -1,5 +1,15 @@
 User guide for the Electra One VCVRack preset. This is designed to work with the VCVRack Orestes-One module.
 
+## Getting Connected
+
+When the VCVRack E1 preset is first opened, it will start sending a MIDI sysex polling command every few seconds looking for an Orestes-One VCVRack module to receive and respond with its plugin version.  Page 1 of the preset shows a group with "Searching for compatible Orestes-One". 
+
+When a VCVRack patch is opened with an active Orestes-One module, or you add an Orestes-One to a patch (NB: Only add one to each VCVRack patch!), it will pick up the polling request, and return the RSBATechModule plugin [semver](https://semver.org/) version (e.g. "2.1.0"). The E1 preset will check if that is going to work with its own internal version (major and minor versions must be the same). 
+
+If versions match, the warning disappears, and Pages 1-6 will show the current loaded mapped parameters in the Orestes-One plugin (if any).
+
+If versions do not match, the warning turns red and shows "Incompatible Orestes_one v<version>!". The E1 preset will continue polling.
+
 ## Pages 1 - 6
 
 ![Page 1](https://github.com/rjsmith/rsbatech-modules/blob/main/images/E1VCVRackPresetModule.png?raw=true)
