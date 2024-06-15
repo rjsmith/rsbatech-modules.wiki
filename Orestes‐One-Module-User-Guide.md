@@ -7,6 +7,7 @@ This is the user guide of the Orestes-One VCV Rack module.
 > A large proportion of Orestes-One code was directly copied from the Stoermelder plugin-one codebase. Please do not contact stoermelder for support of Orestes-One.  Any issues or bugs in Orestes-One should be reported on this repo, thanks.
 
 ## Context Menu
+### MIDI-CAT Options
 
 | Menu Option | Action |
 | ----------- | ------ |
@@ -17,15 +18,29 @@ This is the user guide of the Orestes-One VCV Rack module.
 | **Re-send MIDI feedback** | Manually send mapping snapshot to Electra One, shouldn't be necessary in normal operation |
 | **User interface** | UI settings |
 | **Status overlay** | Toggle the mapped parameter value overlay on the VCV Rack UI |
+
+### Parameter Mapping
+
+| Menu Option | Action |
+| ----------- | ------ |
 | **Automap this rack** | One-click parameter mapping for every module in the VCV Rack patch. See [Automapping](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#automapping) below. |
 | **Map module (select)** | Choose how to add parameters to the active mapping list, then select a module. Its parameters will be added to the mapping list where you can then map to Electra One controls on pages 1-6 of the VCVRack E1 preset |
 | **Add module to library** | This lists the module(s) for parameters in the active mapping list. Selecting one adds the mapped parameters for that module to the [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) |
 | **Save rack - level mapping** | This saves the current mapping list as a special [Rack - level mapping](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#rack---level-mapping) (overwriting an existing rack-level mapping, if defined).  |
 | **Clear Mappings** | Clears the mapping list. Does not affect the Mapping Library |
-| **Apply module mapping** | Turn on the apply mode. Then select a module in the VCV Rack patch. If it has a mapping in the Mapping Library, it will be written into the active mapping list and sent to Electra-One |
+| **Apply module mapping** | Turns on the apply mode. Then select a module in the VCV Rack patch. If it has a mapping in the Mapping Library, it will be written into the active mapping list and sent to Electra-One |
 | **Apply rack-level mapping** | Switches the active mapping list to the saved rack-level mapping |
 
+### Mapping List
 
+| Menu Option | Action |
+| ----------- | ------ |
+| **Autosave changes into mapping library** | If on, it will immediately save any new or amended module mappings into the [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
+| **Manage library mapping** | Lists all of the VCV Rack Plugins and modules in the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). You can delete and export module mappings here |
+| **Import mapping into library** | Import module mappings from a selected JSON file into the loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). |
+| **Save mapping library** | Manually saves the loaded mapping library to the currently selected mapping library JSON file |
+| **Change mapping library** | Select a different mapping library JSON file to load into Orestes-One |
+| **<mapping library filename >** | Shows the filename of the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
 
 ## Automapping
 
