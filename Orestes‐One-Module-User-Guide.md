@@ -6,7 +6,7 @@ This is the user guide of the Orestes-One VCV Rack module.
 > [!IMPORTANT]
 > A large proportion of Orestes-One code was directly copied from the Stoermelder plugin-one codebase. Please do not contact stoermelder for support of Orestes-One.  Any issues or bugs in Orestes-One should be reported on this repo, thanks.
 
-## Context Menu
+## Orestes-One Context Menu
 ### MIDI-CAT Options
 
 | Menu Option | Action |
@@ -31,7 +31,7 @@ This is the user guide of the Orestes-One VCV Rack module.
 | **Apply module mapping** | Turns on the apply mode. Then select a module in the VCV Rack patch. If it has a mapping in the Mapping Library, it will be written into the active mapping list and sent to Electra-One |
 | **Apply rack-level mapping** | Switches the active mapping list to the saved rack-level mapping |
 
-### Mapping List
+### Mapping Library
 
 | Menu Option | Action |
 | ----------- | ------ |
@@ -42,14 +42,15 @@ This is the user guide of the Orestes-One VCV Rack module.
 | **Change mapping library** | Select a different mapping library JSON file to load into Orestes-One |
 | _mapping library filename_ | Shows the filename of the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
 
-## Automapping
-
-## Rack - Level Mapping
-
-
 ## Mapping Library 
 
 
+## Automapping
+
+## Rack - Level Mapping
+Designed to let you switch between a single rack patch - level mapping, and individual module mappings. This works really well for patches that use the [MindMeldModular PatchMaster](https://library.vcvrack.com/MindMeldModular/PatchMaster) to create performance controls.
+
+Map the PatchMaster controls to up to 216 Electra-One controls in pages 1-6, then save that as the rack-level mapping. The rack-level mapping is saved with the VCV rack patch and Orestes-One presets.  You can now play the patch via Electra-One and the PatchMaster performance controls.  But you can load the mapping for any individual mapped module at any time (e.g. from page 12 of the E1 VCVrack preset), then switch back to the rack-level mapping again.
 
 ## Changes to MIDI-CAT features
 
