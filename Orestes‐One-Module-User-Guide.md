@@ -6,12 +6,38 @@ This is the user guide of the Orestes-One VCV Rack module.
 > [!IMPORTANT]
 > A large proportion of Orestes-One code was directly copied from the Stoermelder plugin-one codebase. Please do not contact stoermelder for support of Orestes-One.  Any issues or bugs in Orestes-One should be reported on this repo, thanks.
 
+## Context Menu
+
+| Menu Option | Action |
+| ----------- | ------ |
+| **Panel**    | Select light or dark UI theme  |
+| **Preset Load** | ????                        |
+| **Precision**  | Sets the feedback message rate back to Electra-One |
+| **Mode** | Set the parameter mapping mode between normal "Operating" and "Locate and indicate", useful for checking which module parameter is mapped |
+| **Re-send MIDI feedback** | Manually send mapping snapshot to Electra One, shouldn't be necessary in normal operation |
+| **User interface** | UI settings |
+| **Status overlay** | Toggle the mapped parameter value overlay on the VCV Rack UI |
+| **Automap this rack** | One-click parameter mapping for every module in the VCV Rack patch. See [Automapping](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#automapping) below. |
+| **Map module (select)** | Choose how to add parameters to the mapping list, then select a module. Its parameters will be added to the mapping list where you can then map to Electra One controls on pages 1-6 of the VCVRack E1 preset |
+| **Add module to library** | This lists the module(s) for parameters in the mapping list. Selecting one adds the mapped parameters for that module to the [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) |
+| **Save rack - level mapping** | This saves the current mapping list as a special [Rack - level mapping](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#rack---level-mapping) (overwriting an existing rack-level mapping, if defined).  |
+
+
+## Automapping
+
+## Rack - Level Mapping
+
+
+## Mapping Library 
+
+
+
 ## Changes to MIDI-CAT features
 
 Unless otherwise stated below, all of the [MIDI-CAT features](https://github.com/stoermelder/vcvrack-packone/blob/v2/docs/MidiCat.md#additional-features) (up to [packOne v2.0.0-beta4](https://github.com/stoermelder/vcvrack-packone/blob/v2/CHANGELOG.md#20beta4) at time of writing this version of the wiki) are supported.
 
-* Removed MIDI CC7 and MIDI Note mapping
-* Added two more required MIDI port selections
+* Removed MIDI CC7 and MIDI Note mapping, replaced with packed 14bit sysex messages
+* Added two more required MIDI port selections, for Electra-One's CTRL MIDI ports
 * Combined the MIDI-CAT-MEM expander controls into the Orestes-One module widget
 * Removed the "Map module (left)" right-click mapping option, to help cut down the size of the context menu list.
 * Removed importing presets from VCV MIDI-MAP
