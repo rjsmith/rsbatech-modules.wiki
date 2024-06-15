@@ -40,7 +40,7 @@ This is the user guide of the Orestes-One VCV Rack module.
 | **Import mapping into library** | Import module mappings from a selected JSON file into the loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). |
 | **Save mapping library** | Manually saves the loaded mapping library to the currently selected mapping library JSON file |
 | **Change mapping library** | Select a different mapping library JSON file to load into Orestes-One |
-| **<mapping library filename >** | Shows the filename of the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
+| _mapping library filename_ | Shows the filename of the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
 
 ## Automapping
 
