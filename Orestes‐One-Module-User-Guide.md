@@ -18,9 +18,13 @@ This is the user guide of the Orestes-One VCV Rack module.
 | **User interface** | UI settings |
 | **Status overlay** | Toggle the mapped parameter value overlay on the VCV Rack UI |
 | **Automap this rack** | One-click parameter mapping for every module in the VCV Rack patch. See [Automapping](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#automapping) below. |
-| **Map module (select)** | Choose how to add parameters to the mapping list, then select a module. Its parameters will be added to the mapping list where you can then map to Electra One controls on pages 1-6 of the VCVRack E1 preset |
-| **Add module to library** | This lists the module(s) for parameters in the mapping list. Selecting one adds the mapped parameters for that module to the [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) |
+| **Map module (select)** | Choose how to add parameters to the active mapping list, then select a module. Its parameters will be added to the mapping list where you can then map to Electra One controls on pages 1-6 of the VCVRack E1 preset |
+| **Add module to library** | This lists the module(s) for parameters in the active mapping list. Selecting one adds the mapped parameters for that module to the [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) |
 | **Save rack - level mapping** | This saves the current mapping list as a special [Rack - level mapping](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#rack---level-mapping) (overwriting an existing rack-level mapping, if defined).  |
+| **Clear Mappings** | Clears the mapping list. Does not affect the Mapping Library |
+| **Apply module mapping** | Turn on the apply mode. Then select a module in the VCV Rack patch. If it has a mapping in the Mapping Library, it will be written into the active mapping list and sent to Electra-One |
+| **Apply rack-level mapping** | Switches the active mapping list to the saved rack-level mapping |
+
 
 
 ## Automapping
