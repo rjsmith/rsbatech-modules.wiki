@@ -37,7 +37,8 @@ This is the user guide of the Orestes-One VCV Rack module.
 | ----------- | ------ |
 | **Autosave changes into mapping library** | If on, it will immediately save any new or amended module mappings into the [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
 | **Manage library mapping** | Lists all of the VCV Rack Plugins and modules in the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). You can delete and export module mappings here |
-| **Import mapping into library** | Import module mappings from a selected JSON file into the loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). |
+| **Import module mappings from file** | Select a JSON library file to import module mappings from into the loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). |
+| **Import module mappings from factory library | Import mappings from the Orestes-One factory mapping library file |
 | **Save mapping library** | Manually saves the loaded mapping library to the currently selected mapping library JSON file |
 | **Change mapping library** | Select a different mapping library JSON file to load into Orestes-One |
 | _mapping library filename_ | Shows the filename of the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
