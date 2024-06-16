@@ -12,7 +12,7 @@ This is the user guide of the Orestes-One VCV Rack module.
 | Menu Option | Action |
 | ----------- | ------ |
 | **Panel**    | Select light or dark UI theme  |
-| **Preset Load** | ????                        |
+| **Preset Load** | Change what mapping list data is imported from a loaded Orestes-One preset |
 | **Precision**  | Sets the feedback message rate back to Electra-One |
 | **Mode** | Set the parameter mapping mode between normal "Operating" and "Locate and indicate", useful for checking which module parameter is mapped |
 | **Re-send MIDI feedback** | Manually send mapping snapshot to Electra One, shouldn't be necessary in normal operation |
@@ -38,7 +38,7 @@ This is the user guide of the Orestes-One VCV Rack module.
 | **Autosave changes into mapping library** | If on, it will immediately save any new or amended module mappings into the [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
 | **Manage library mapping** | Lists all of the VCV Rack Plugins and modules in the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). You can delete and export module mappings here |
 | **Import module mappings from file** | Select a JSON library file to import module mappings from into the loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). |
-| **Import module mappings from factory library | Import mappings from the Orestes-One factory mapping library file |
+| **Import module mappings from factory library | Import mappings from the Orestes-One [factory mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#factory-mapping-library) file |
 | **Save mapping library** | Manually saves the loaded mapping library to the currently selected mapping library JSON file |
 | **Change mapping library** | Select a different mapping library JSON file to load into Orestes-One |
 | _mapping library filename_ | Shows the filename of the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
@@ -71,6 +71,21 @@ Unless otherwise stated below, all of the [MIDI-CAT features](https://github.com
 Orestes-One comes with a [factory mapping library JSON file](https://github.com/rjsmith/rsbatech-modules/blob/main/presets/OrestesOne/factory-midimap-library.json). When you first open Orestes-One after installing it for the first time, Orestes-One will copy the factory mapping library into the Orestes-One Rack user folder with the name "mapping-library.json" to get you started.
 
 Future versions of Orestes-One may include additional module mappings in its factory library.
+
+Module Mappings included in the factory mapping file:
+
+| Plugin      | Module | Added in Orestes-One version |
+| ----------- | ------ | ---------------------------- |
+| Airwindows Suite For Rack v2.11.0 | All | 2.0.0-alpha1 |
+| Alright Devices v2.1.0 | All | 2.0.0-alpha1 |
+| Audible Instruments v2.0.0 | All | 2.0.0-alpha1 |
+| Befaco v2.7.1 | All | 2.0.0-alpha1 |
+| Doepfer v2.0.3 | A-124 VCF5 Wasp Filter | 2.0.0-alpha1 |
+| Impromptu v2.4.3 | Clkd<br>Clocked | 2.0.0-alpha1 |
+| Mindmeld v2.4.0 | AuxSpander<br>AuxSpanderJr<br>BassMaster<br>BassMasterJr<br>EqMaster<br>MasterChannel<br>Mixmaster<br>MixMasterJr | 2.0.0-alpha1 |
+
+
+
 
 
 in a V
