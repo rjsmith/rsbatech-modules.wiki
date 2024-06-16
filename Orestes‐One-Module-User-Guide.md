@@ -65,3 +65,13 @@ Unless otherwise stated below, all of the [MIDI-CAT features](https://github.com
 * The functionality in the MIDI-CAT-MEM expander was folded into the Orestes-One module and then extended.
 * Orestes-One does NOT provide expanders or support use with the MIDI-CAT expanders (expander - supporting code in MIDI-CAT was removed from Orestes-One)
 
+## Factory Mapping Library
+
+Orestes-One comes with a [factory mapping library JSON file](https://github.com/rjsmith/rsbatech-modules/blob/main/presets/OrestesOne/factory-midimap-library.json). When you first open Orestes-One after installing it for the first time, Orestes-One will copy the factory mapping library into the Orestes-One Rack user folder with the name "mapping-library.json" to get you started.
+
+Future versions of Orestes-One may include additional module mappings in its factory library.
+
+
+in a V
+
+
