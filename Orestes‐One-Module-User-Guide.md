@@ -6,7 +6,7 @@ This is the user guide of the Orestes-One VCV Rack module.
 > [!IMPORTANT]
 > A large proportion of Orestes-One code was directly copied from the Stoermelder plugin-one codebase. Please do not contact stoermelder for support of Orestes-One.  Any issues or bugs in Orestes-One should be reported on this repo, thanks.
 
-## Orestes-One Context Menu
+## Orestes-One Main Context Menu
 ### MIDI-CAT Options
 
 | Menu Option | Action |
@@ -39,14 +39,37 @@ This is the user guide of the Orestes-One VCV Rack module.
 | **Manage library mapping** | Lists all of the VCV Rack Plugins and modules in the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). You can delete and export module mappings here |
 | **Import module mappings from file** | Select a JSON library file to import module mappings from into the loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). |
 | **Import module mappings from factory library | Import mappings from the Orestes-One [factory mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#factory-mapping-library) file |
-| **Save mapping library** | Manually saves the loaded mapping library to the currently selected mapping library JSON file |
+| **Save mapping library...** | Manually save the loaded mapping library to a mapping library JSON file |
 | **Change mapping library** | Select a different mapping library JSON file to load into Orestes-One |
 | _mapping library filename_ | Shows the filename of the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
 
+## Orestes-One Mapping List Context Menu
+
+Right-clicking on any row in the main mappings list shows a per-parameter context menu. This lets you add slew and range changes to each mapped parameter.  It is identical to the MIDI-CAT per-parameter menu (except it only handles 14 bit NPRN values 0..16383). 
+
 ## Mapping Library 
 
+Orestes-One holds a library of per-module parameter mappings in internal memory. Once loaded, you will be able to control any instances of mapped modules in the current VCVRack patch from your Electra-One. 
+
+The library is loaded from a JSON file into Orestes-One memory, and can be automatically and / or manually dumped back into the same file.  You can also:
+
+* Load a different library file
+* Import module mappings into your current library from other Orestes-One library files (so people can curate and share their own mappings)
+* Import module mappings from the Orestes-One [factory mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#factory-mapping-library) file
+* Export mappings for modules in a single VCVRack plugin into a new library file
+
+> [!WARNING]
+> Orestes-One presets and saved VCVRack patch data only store the path to a local mappings library file, not the mappings themselves. When you open a VCVRack patch with a saved library filepath, add an Orestes-One module to a patch, or switch Orestes-One presets, the library file is read and loaded into Orestes-One.  If you want to re-open a patch with exactly the same mapped modules available every time, it is suggested you make a copy of the library file and save it alongside the .vcv file, then select it in the Orestes-One in that patch and then save the patch again. 
 
 ## Automapping
+
+Orestes-One (directly) copies the manual parameter mapping capabilities from Stoermelder's MIDI-CAT module.  This is great if you want to hand-craft parameter layouts across the six pages of 36 controls each on the Electra-One (which will saved in the mapping library for re-use in any other patch that loads the same library file). 
+
+However, to help speed that workflow up if you are OK just to have the controls mapped in order that they are defined in the code of a given VCVRack module across the Electra-One controls starting from the top of page 1, then use the Automap functions:
+
+* You can automap all the parameters of a single module and add that to your module library. Automapped modules show up in the "Manage library
+mappings" list with a **(A)** after the module name. 
+* You can automap all the parameters of **all* the modules in a patch in one go. You can decide to either skip any modules that you already have mappings for in your current loaded library, or overwrite them with the new automapped ones.
 
 ## Rack - Level Mapping
 Designed to let you switch between a single rack patch - level mapping, and individual module mappings. This works really well for patches that use the [MindMeldModular PatchMaster](https://library.vcvrack.com/MindMeldModular/PatchMaster) to create performance controls.
