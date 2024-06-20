@@ -10,7 +10,9 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 ## Getting Started & Performance
 
-Basic E1 / O1 usage, main E1 performance controls
+1. Until / unless Orestes-One is added to the VCVRack Library, you will need to install it yourself using a pre-built installer available in this git repository.  You will also need to repeat this process to upgrade the plugin to a later version.
+
+
  
 ## Mapping Workflows
 
