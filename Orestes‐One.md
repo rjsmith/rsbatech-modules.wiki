@@ -8,7 +8,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 * [Electra-One VCVRack preset user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-VCVRack-Preset-User-Guide)
 
-## Getting Started & Performance
+## Getting Started
 
 1. Until / unless Orestes-One is added to the VCVRack Library, you will need to install it yourself using a [pre-built installer](https://github.com/rjsmith/rsbatech-modules/releases) available in this git repository.  Download the installer for your operating system, unzip and copy the `*.vcvrackplugin` file into your `Rack2/plugins-<arch>/` folder, and re-start VCVRack.  You will also need to repeat this process to upgrade the plugin to a later version.
 
