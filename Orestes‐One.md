@@ -16,7 +16,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 3. Add the Orestes-One module to a VCVRack patch.
 
-4. Select the four MIDI Ports needed for 2-way communication with your Electra-One controller:
+4. Select the four MIDI Ports needed for 2-way communication with your Electra-One controller (the Electra-One USB port names might be different on your computer - they vary between mac, windows and linux):
    - e1 data port input = Electra Port 1 Channel 1
    - e1 data port output = Electra Port 1 Channel 1
    - e1 ctrl port input = Electra CTRL Channel 1
