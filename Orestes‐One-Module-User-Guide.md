@@ -103,6 +103,7 @@ Module Mappings included in the factory mapping file:
 | Alright Devices v2.1.0 | All | 2.0.0-alpha1 |
 | Audible Instruments v2.0.0 | All | 2.0.0-alpha1 |
 | Befaco v2.7.1 | All | 2.0.0-alpha1 |
+| Bogaudio v2.4.45 | All | 2.0.0-beta2 |
 | Doepfer v2.0.3 | A-124 VCF5 Wasp Filter | 2.0.0-alpha1 |
 | Impromptu v2.4.3 | Clkd<br>Clocked | 2.0.0-alpha1 |
 | Mindmeld v2.4.0 | AuxSpander<br>AuxSpanderJr<br>BassMaster<br>BassMasterJr<br>EqMaster<br>MasterChannel<br>Mixmaster<br>MixMasterJr | 2.0.0-alpha1 |
