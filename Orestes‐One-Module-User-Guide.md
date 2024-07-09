@@ -108,6 +108,7 @@ Module Mappings included in the factory mapping file:
 | FLAG Free v2.2.5 | All | 2.0.0-beta3 |
 | Impromptu v2.4.3 | Clkd<br>Clocked | 2.0.0-alpha1 |
 | Mindmeld v2.4.0 | AuxSpander<br>AuxSpanderJr<br>BassMaster<br>BassMasterJr<br>EqMaster<br>MasterChannel<br>Mixmaster<br>MixMasterJr | 2.0.0-alpha1 |
+| Valley v2.4.5 | All | 2.0.0-beta3 |
 | VCV Core v2.5.2 | Audio 2 | 2.0.0-alpha1 |
 | VCV Drums v2.1.10 | All | 2.0.0-alpha1 |
 | VCV Free v2.5.2 | All | 2.0.0-alpha1 |
