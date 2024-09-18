@@ -118,6 +118,9 @@ Module Mappings included in the factory mapping file:
 | VCV Pro v2.1.2 | Chorus<br>Convolver<br>Flanger<br>Phaser<br>Reverb<br> | 2.0.0-alpha1 |
 | VCV Recorder v2.0.3 | Recorder | 2.0.0-alpha1 |
 | Venom v2.7.0 | Knob5 | 2.0.0-alpha1 |
+| Vult Compacts v2.0.13 | All | 2.0.0-beta4 |
+| Vult Modules v2.0.13 | All | 2.0.0-beta4 |
+| Vult Mysteries v2.0.13 | All | 2.0.0-beta4 |
 
 
 
