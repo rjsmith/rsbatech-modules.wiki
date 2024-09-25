@@ -97,7 +97,7 @@ Future versions of Orestes-One may include additional module mappings in its fac
 
 Module Mappings included in the factory mapping file:
 
-| Plugin      | Module | Added in Orestes-One version |
+| Plugin      | Module | Last updated in Orestes-One version |
 | ----------- | ------ | ---------------------------- |
 | Airwindows Suite For Rack v2.11.0 | All | 2.0.0-alpha1 |
 | Alright Devices v2.1.0 | All | 2.0.0-alpha1 |
@@ -112,11 +112,12 @@ Module Mappings included in the factory mapping file:
 | Minimal Friction v2.1.0 | Kanon | 2.0.0-beta3 |
 | NANO Modules v2.3.6 | All | 2.0.0-beta3 |
 | Nonlinear Circuits v2.2.0 | All | 2.0.0-beta3 | 
+| ProkModular v2.0.3 | All | 2.0.0-beta5 |
 | Valley v2.4.5 | All | 2.0.0-beta3 |
 | VCV Core v2.5.2 | Audio 2 | 2.0.0-alpha1 |
 | VCV Drums v2.1.10 | All | 2.0.0-alpha1 |
 | VCV Free v2.5.2 | All | 2.0.0-alpha1 |
-| VCV Pro v2.1.2 | Chorus<br>Convolver<br>Flanger<br>Phaser<br>Reverb<br> | 2.0.0-alpha1 |
+| VCV Pro v2.2.0 | Chorus<br>Compressor<br>Convolver<br>Flanger<br>Phaser<br>Reverb<br> | 2.0.0-beta5 |
 | VCV Recorder v2.0.3 | Recorder | 2.0.0-alpha1 |
 | Venom v2.7.0 | Knob5 | 2.0.0-alpha1 |
 | Vult Compacts v2.0.13 | All | 2.0.0-beta4 |
