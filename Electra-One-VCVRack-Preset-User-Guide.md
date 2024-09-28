@@ -38,7 +38,7 @@ The E1 VCVRack preset implements extra functions by tapping different combinatio
 | Single tap pots 9,10,11 together | Switches to the mapped VCVRack module to the **right** of the current mapped module |
 | Single tap pots 10,11,12 together | Resets and displays all E1 controls (does not send any changes to VCVRack) |
 | Single tap pots 1,2,7 together | Switches to the Orestes-One "Rack mapping" |
-| Single tap pots 5,6,12 together | Remotely sets Orestes-One to "Apply" mode - click on a module in VCVRack to switch the mapping to it |
+| Single tap pots 5,6,12 together | Remotely set Orestes-One to "Apply" mode - then click on a pre-mapped module in VCVRack to switch the mapping to it |
 
 ** Use the standard E1 page switch button to switch to control pages 5 & 6.
 
