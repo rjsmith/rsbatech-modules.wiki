@@ -18,25 +18,37 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 1. Until / unless Orestes-One is added to the VCVRack Library, you will need to install it yourself using a [pre-built installer](https://github.com/rjsmith/rsbatech-modules/releases) available in this git repository.  See the repo README for instructions on how to [install the pre-built binaries](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#installation-from-repo---built-installers) or [compile and install](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#building--installation-from-source-code) yourself.
 
-2. Load the ["VCV Rack 2" preset](https://app.electra.one/preset/4rIzUF8a60kXiYsyvlTN) from the Electra-One Preset Library into a free preset slot on your Electra One controller.  Make sure your Electra-One is connected to your computer via USB.
+2. Make sure you running Electra One firmware v3.7 (current beta) or above.
 
-3. Add the Orestes-One module to a VCVRack patch.
+3. Paste this into the Development Sandbox browser page to disable Electra One's automated "reset to default" action when you double tap a pot (it interferes with the reset value command sent to the Orestes One module by the VCV Rack preset, making it almost unusable):
 
-4. Select the four MIDI Ports needed for 2-way communication with your Electra-One controller (the Electra-One USB port names might be different on your computer - they vary between mac, windows and linux):
+```
+{
+  "uiFeatures": {
+    "controlDoubleClickAction": "none"
+  }
+}
+```
+
+4. Load the ["VCV Rack 2" preset](https://app.electra.one/preset/4rIzUF8a60kXiYsyvlTN) from the Electra-One Preset Library into a free preset slot on your Electra One controller.  Make sure your Electra-One is connected to your computer via USB.
+
+5. Add the Orestes-One module to a VCVRack patch.
+
+6. Select the four MIDI Ports needed for 2-way communication with your Electra-One controller (the Electra-One USB port names might be different on your computer - they vary between mac, windows and linux):
    - e1 data port input = Electra Port 1 Channel 1
    - e1 data port output = Electra Port 1 Channel 1
    - e1 ctrl port input = Electra CTRL Channel 1
    - e1 ctrl port input = Electra CTRL Channel 1
 
-5. Orestes-One will load and copy its [factory mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#factory-mapping-library) into the module if the preset does not already have a mapping library selected.  The number label on the bottom right-hand corner shows the number of loaded mapped modules. 
+7. Orestes-One will load and copy its [factory mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#factory-mapping-library) into the module if the preset does not already have a mapping library selected.  The number label on the bottom right-hand corner shows the number of loaded mapped modules. 
 
-5. The Electra-One "VCV Rack 2" preset should briefly show "Searching for compatible Orestes-One..." on Page 1, then display the current parameter mappings in the Orestes-One module. If there are none, this will just show a page with unmapped controllers.
+8. The Electra-One "VCV Rack 2" preset should briefly show "Searching for compatible Orestes-One..." on Page 1, then display the current parameter mappings in the Orestes-One module. If there are none, this will just show a page with unmapped controllers.
 
-6. Press pots 7,8 & 9 together (or press the Electra-One  **[MENU]** button and select Page 12 "Select Module").
+9. Press pots 7,8 & 9 together (or press the Electra-One  **[MENU]** button and select Page 12 "Select Module").
 
-7. Page 12 "SELECT Module" will display any pre-mapped modules in your VCVRack patch that is in the loaded mapping library.  Press a module  button control on the Electra-One display to load that mapping into Orestes-One. 
+10. Page 12 "SELECT Module" will display any pre-mapped modules in your VCVRack patch that is in the loaded mapping library.  Press a module  button control on the Electra-One display to load that mapping into Orestes-One. 
 
-8. Electra-One switches to Page 1. You can now start adjusting any of the first 36 controls which will immediately change the mapped VCVrack module parameter.
+11. Electra-One switches to Page 1. You can now start adjusting any of the first 36 controls which will immediately change the mapped VCVrack module parameter.
 
 See [Pages 1-6](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-VCVRack-Preset-User-Guide#pages-1---6) for more details on how to use and navigate around the VCVRack patch. 
  
@@ -56,7 +68,7 @@ Typical mapping workflows, in approximate order of increasing complexity and sop
   * Delete all mappings from the current loaded library file for a given plugin
   * Export all mappings from the current loaded library for a given plugin
   * Delete the mapping of a single module from the current loaded library file
-etc
+
 
 
 
