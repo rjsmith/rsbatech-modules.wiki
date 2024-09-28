@@ -8,6 +8,10 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 * [Electra-One VCVRack preset user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-VCVRack-Preset-User-Guide)
 
+> [!WARNING]
+> *28 Sep 2024* The "VCV Rack 2" Electra One preset will ONLY work with firmware 3.7.
+> Please install the [latest 3.7 beta firmware](https://forum.electra.one/t/v3-7-testing/3219/1) before trying to run this preset. 
+
 ## Getting Started
 
 1. Until / unless Orestes-One is added to the VCVRack Library, you will need to install it yourself using a [pre-built installer](https://github.com/rjsmith/rsbatech-modules/releases) available in this git repository.  See the repo README for instructions on how to [install the pre-built binaries](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#installation-from-repo---built-installers) or [compile and install](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#building--installation-from-source-code) yourself.
