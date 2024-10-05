@@ -105,6 +105,7 @@ Module Mappings included in the factory mapping file:
 | Befaco v2.7.1 | All | 2.0.0-alpha1 |
 | Bogaudio v2.4.45 | All | 2.0.0-beta2 |
 | ChowDSP v2.0.1 | All | 2.0.0-beta3 |
+| CV Funk v2.0.8 | Pressed Duck | 2.0.0-beta6 |
 | Doepfer v2.0.3 | A-124 VCF5 Wasp Filter | 2.0.0-alpha1 |
 | FLAG Free v2.2.5 | All | 2.0.0-beta3 |
 | Impromptu v2.4.3 | Clkd<br>Clocked | 2.0.0-alpha1 |
