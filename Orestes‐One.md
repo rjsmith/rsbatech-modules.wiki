@@ -20,7 +20,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 2. Make sure you running Electra One firmware v3.7 (current beta) or above.
 
-3. Paste this into the Development Sandbox browser page to disable Electra One's automated "reset to default" action when you double tap a pot (it interferes with the reset value command sent to the Orestes One module by the VCV Rack preset, making it almost unusable):
+3. (**Needed until firmware 3.7 is available and the [app.electra](https://app.electra.one/electra) "Controller" page provides direct access to this setting**) Paste this into the Development Sandbox browser page to disable Electra One's automated "reset to default" action when you double tap a pot (it interferes with the reset value command sent to the Orestes One module by the VCV Rack preset, making it almost unusable):
 
 ```
 {
