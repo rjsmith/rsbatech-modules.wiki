@@ -43,6 +43,16 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 8. After a few seconds, the Pylades TouchOSC preset will switch to show the mapped controls, if any, on the Pylades module.
 
 
+> [!WARNING]
+> The Pylades module and the TouchOSC preset have a built-in version check.
+> This makes sure that the TouchOSC preset and its connected Pylades module will work together.
+> The Major and minor versions of both must match (e.g. "v2.1" matches with "v2.1" but not with "V2.0 or v2.2") or you will see this warning:
+>
+> ![Incompatible versions](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCIncompatibleVersionWarning.png?raw=true "Incompatible versions")  | 
+>
+> If you see this, update either your TouchOSC preset or your RSBATechModules VCVRack plugin version so they match.
+
+
 
 
 
