@@ -1,6 +1,6 @@
 This is the documentation of the RSBATechModules Orestes-One VCV Rack module and related Electra-One MIDI controller preset. 
 
-The Orestes-One VCV Rack module provides external VCV Rack parameter control from the Electra-One MIDI controller with two-way display value and control label feedback, remote module switching, automapping etc.  It works together with a custom Electra-One MIDI Controller preset called "VCVRack", which you must have loaded into a preset slot on your Electra-One device. 
+The Orestes-One VCV Rack module provides external VCV Rack parameter control from the Electra-One MIDI controller with two-way display value and control label feedback, remote module switching, automapping etc.  It works together with a custom Electra-One MIDI Controller preset called "VCV Rack 2", which you must have loaded into a preset slot on your Electra-One device. 
 
 [First demo and basic mapping tutorial (Youtube)](https://www.youtube.com/watch?v=rX2rZA0CANs "VCVRack patch control with Electra One MIDI Controller | First Demo")
 
