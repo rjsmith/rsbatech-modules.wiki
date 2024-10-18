@@ -31,7 +31,9 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 6. Configure the Pylades VCVRack module:
 
     **OSC Sender address** = IP address of the TouchOSC device on your network (NB: use the **(i)** button on the TouchOSC connections OSC tab to find out what the IP address is)
+
     **OSC Sender port** = the TouchOSC "Receive Port" set in step 4 above
+
     **OSC Receiver port** = the "Send Port" set in step 4 above.
 
 ![Pylades OSC connection](https://github.com/rjsmith/rsbatech-modules/blob/main/images/PyladesOSCSenderReceiver.png?raw=true "Pylades OSC connections")  | 
