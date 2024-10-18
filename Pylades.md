@@ -22,11 +22,11 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 
     **Zeroconf** = "Default"
 
-![TouchOSC Controller](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCConnections.png?raw=true "Pylades TouchOSC connections")  | 
+![TouchOSC Controller](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCConnections.png?raw=true "Pylades TouchOSC connections")
 
 5. Run the Pylades TouchOSC preset. It will show a warning that it is searching for a connection to a Pylades VCVRack module. The preset will check every five seconds.
 
-![TouchOSC Controller](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCWaitingForPyladesWarning.png?raw=true "Pylades TouchOSC waiting for connection warning")  | 
+![TouchOSC Controller](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCWaitingForPyladesWarning.png?raw=true "Pylades TouchOSC waiting for connection warning")
 
 6. Configure the Pylades VCVRack module:
 
@@ -36,7 +36,7 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 
     **OSC Receiver port** = the "Send Port" set in step 4 above.
 
-![Pylades OSC connection](https://github.com/rjsmith/rsbatech-modules/blob/main/images/PyladesOSCSenderReceiver.png?raw=true "Pylades OSC connections")  | 
+![Pylades OSC connection](https://github.com/rjsmith/rsbatech-modules/blob/main/images/PyladesOSCSenderReceiver.png?raw=true "Pylades OSC connections")
 
 7. Click the Pylades OSC Sender and OSC Receiver buttons to enable the connections - both buttons should light up green.
 
@@ -48,7 +48,7 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 > This makes sure that the TouchOSC preset and its connected Pylades module will work together.
 > The Major and minor versions of both must match (e.g. "v2.1" matches with "v2.1" but not with "V2.0 or v2.2") or you will see this warning:
 >
-> ![Incompatible versions](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCIncompatibleVersionWarning.png?raw=true "Incompatible versions")  | 
+> ![Incompatible versions](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCIncompatibleVersionWarning.png?raw=true "Incompatible versions")
 >
 > If you see this, update either your TouchOSC preset or your RSBATechModules VCVRack plugin version so they match.
 
