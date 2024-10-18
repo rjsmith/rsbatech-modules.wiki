@@ -11,12 +11,41 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 3. Add the Pylades module to a VCVRack patch (from the RSBATechModules plugin).
 
 4. Open the TouchOSC Connections window "OSC" tab, set up a new UDP connection with:
-4.1 Host = IP address of the machine running VCVRack on your network
-4.2 Send Port = a free port on the machine running VCVRack on your network
-4.3 Receive Port = a free port on your TouchOSC device
-4.4 Zeroconf = "Default"
+
+    **Host** = IP address of the machine running VCVRack on your network
+
+    **Send Port** = a free port on the machine running VCVRack on your network
+
+    **Receive Port** = a free port on your TouchOSC device
+
+    **Zeroconf** = "Default"
 
 ![TouchOSC Controller](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCConnections.png?raw=true "Pylades TouchOSC connections")  | 
+
+5. Run the Pylades TouchOSC preset. It will show a warning that it is searching for a connection to a Pylades VCVRack module. The preset will check every five seconds.
+
+![TouchOSC Controller](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCWaitingForPyladesWarning.png?raw=true "Pylades TouchOSC waiting for connection warning")  | 
+
+6. Configure the Pylades VCVRack module:
+
+    **OSC Sender address** = IP address of the TouchOSC device on your network (NB: use the **(i)** button on the TouchOSC connections OSC tab to find out what the IP address is)
+    **OSC Sender port** = the TouchOSC "Receive Port" set in step 4 above
+    **OSC Receiver port** = the "Send Port" set in step 4 above.
+
+![Pylades OSC connection](https://github.com/rjsmith/rsbatech-modules/blob/main/images/PyladesOSCSenderReceiver.png?raw=true "Pylades OSC connections")  | 
+
+7. Click the Pylades OSC Sender and OSC Receiver buttons to enable the connections - both buttons should light up green.
+
+8. After a few seconds, the Pylades TouchOSC preset will switch to show the mapped controls, if any, on the Pylades module.
+
+
+
+
+
+
+
+
+
 
 
 
