@@ -39,7 +39,7 @@ This is the user guide of the Orestes-One VCV Rack module.
 | **Autosave changes into mapping library** | If on, it will immediately save any new or amended module mappings into the [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
 | **Manage library mapping** | Lists all of the VCV Rack Plugins and modules in the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). You can delete and export module mappings here |
 | **Import module mappings from file** | Select a JSON library file to import module mappings from into the loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library). |
-| **Import module mappings from factory library** | Import mappings from the Orestes-One [factory mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#factory-mapping-library) file |
+| **Import module mappings from factory library** | Import mappings from the Orestes-One [factory mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Factory-Module-Mapping-Library) file |
 | **Save mapping library...** | Manually save the loaded mapping library to a mapping library JSON file |
 | **Change mapping library** | Select a different mapping library JSON file to load into Orestes-One |
 | _mapping library filename_ | Shows the filename of the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
@@ -56,7 +56,7 @@ The library is loaded from a JSON file into Orestes-One memory, and can be autom
 
 * Load a different library file
 * Import module mappings into your current library from other Orestes-One library files (so people can curate and share their own mappings)
-* Import module mappings from the Orestes-One [factory mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#factory-mapping-library) file
+* Import module mappings from the Orestes-One [factory mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Factory-Module-Mapping-Library) file
 * Export mappings for modules in a single VCVRack plugin into a new library file
 
 > [!WARNING]
