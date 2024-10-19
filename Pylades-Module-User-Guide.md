@@ -8,3 +8,12 @@ The operation of this module is almost identical to that of Orestes-One, apart f
 > [!IMPORTANT]
 > A large proportion of Pylades code was directly copied from the Stoermelder plugin-one codebase. Please do not contact stoermelder for support of this module.  Any issues or bugs should be reported on this repo, thanks.
 
+## OSC Connections
+
+Pylades needs send (to TouchOSC) and receive (from TouchOSC) OSC connections on your local computer network.  You will need to find out the current IPv4 network addresses of both the computer running VCVRack and the device running TouchOSC.  
+
+* **OSC Sender address** = the IPv4 address of the TouchOSC device (use the (i) button on the TouchOSC connections tab to find out what that is)
+* **OSC Sender port** = the port set as the "Receive Port" in the TouchOSC connections page
+* **OSC Receiver** = the port on the VCVRack computer that will be used to receive remote OSC messages from TouchOSC. Try something like `8887`.
+
+For further help, see the [Getting started - OSC guide](https://hexler.net/touchosc/manual/getting-started-osc) on the TouchOSC website.
