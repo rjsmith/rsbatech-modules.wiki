@@ -31,4 +31,10 @@ Each control has a horizontal fader, a LCD showing the mapped parameter name (as
 
 The fader uses TouchOSC's [RELATIVE response mode](https://hexler.net/touchosc/manual/controls#fader), which means when you place your finger anywhere within the fader, the fader will not immediately jump to a new value. You can then drag your finger left and right to adjust the fader's value.
 
+If you hold down the "Shift" button, you can double tap any mapped fader to send a command to reset the parameter to its default value (as set by the mapped module itself).  Release the shift button to return to normal use.  
+
+If there are more than one page of mapped parameters in the current mapped parameters list, the other pages will be highlighted in the page tabs.
+
+![Mapped pages](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCMappedPages.png?raw=true "Mapped control pages")
+
 
