@@ -14,6 +14,6 @@ Pylades needs send (to TouchOSC) and receive (from TouchOSC) OSC connections on 
 
 * **OSC Sender address** = the IPv4 address of the TouchOSC device (use the (i) button on the TouchOSC connections tab to find out what that is)
 * **OSC Sender port** = the port set as the "Receive Port" in the TouchOSC connections page
-* **OSC Receiver** = the port on the VCVRack computer that will be used to receive remote OSC messages from TouchOSC. Try something like `8887`.
+* **OSC Receiver** = the port on the VCVRack computer that will be used to receive remote OSC messages from TouchOSC. Try something like `8887`.  This port will need to be set as the "Send Port" in the TouchOSC connections tab.
 
 For further help, see the [Getting started - OSC guide](https://hexler.net/touchosc/manual/getting-started-osc) on the TouchOSC website.
