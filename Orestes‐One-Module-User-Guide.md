@@ -17,6 +17,7 @@ This is the user guide of the Orestes-One VCV Rack module.
 | **Mode** | Set the parameter mapping mode between normal "Operating" and "Locate and indicate", useful for checking which module parameter is mapped |
 | **Re-send MIDI feedback** | Manually send mapping snapshot to Electra One, shouldn't be necessary in normal operation |
 | **User interface** | UI settings |
+| **Scroll to module** | **(Added)** Optionally centre rack viewport on selected module |
 | **Status overlay** | Toggle the mapped parameter value overlay on the VCV Rack UI |
 
 ### Parameter Mapping
