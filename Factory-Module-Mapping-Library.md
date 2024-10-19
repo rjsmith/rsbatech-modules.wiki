@@ -1,0 +1,40 @@
+## Factory Mapping Library
+
+The RSBATechModules plugin comes with a [factory mapping library JSON file](https://github.com/rjsmith/rsbatech-modules/blob/main/presets/factory-midimap-library.json). It is used for both Orestes-One and the Pylades modules.  When you first open either module after installing the plugin for the first time, they will copy the factory mapping library into their own user presets folder with the name "mapping-library.json" to get you started.
+
+Updates to the factory library published in new versions of the RSBATechModules plugin can be added to each module's current library file using the 
+
+Module Mappings included in the factory mapping file:
+
+| Plugin      | Module | Last updated in Orestes-One version |
+| ----------- | ------ | ---------------------------- |
+| Airwindows Suite For Rack v2.11.0 | All | 2.0.0-alpha1 |
+| Alright Devices v2.1.0 | All | 2.0.0-alpha1 |
+| Audible Instruments v2.0.0 | All | 2.0.0-alpha1 |
+| Befaco v2.7.1 | All | 2.0.0-alpha1 |
+| Bogaudio v2.4.45 | All | 2.0.0-beta2 |
+| ChowDSP v2.0.1 | All | 2.0.0-beta3 |
+| CV Funk v2.0.8 | Pressed Duck | 2.0.0-beta6 |
+| Doepfer v2.0.3 | A-124 VCF5 Wasp Filter | 2.0.0-alpha1 |
+| FLAG Free v2.2.5 | All | 2.0.0-beta3 |
+| Impromptu v2.4.3 | Clkd<br>Clocked | 2.0.0-alpha1 |
+| Mindmeld v2.4.0 | AuxSpander<br>AuxSpanderJr<br>BassMaster<br>BassMasterJr<br>EqMaster<br>MasterChannel<br>Mixmaster<br>MixMasterJr | 2.0.0-alpha1 |
+| Minimal Friction v2.1.0 | Kanon | 2.0.0-beta3 |
+| NANO Modules v2.3.6 | All | 2.0.0-beta3 |
+| Nonlinear Circuits v2.2.0 | All | 2.0.0-beta3 | 
+| ProkModular v2.0.3 | All | 2.0.0-beta5 |
+| Stochastic Telegraph v2.0.17 | Drifter<br>Fuse<br>Memory<br>Ruminate<br>Fixation>br>Embellish<br>Venn | 2.0.0-beta6 |
+| SurgeXT v2.2.4.0 | All | 2.0.0-beta6 |
+| Valley v2.4.5 | All | 2.0.0-beta3 |
+| VCV Core v2.5.2 | Audio 2 | 2.0.0-alpha1 |
+| VCV Drums v2.1.10 | All | 2.0.0-alpha1 |
+| VCV Free v2.5.2 | All | 2.0.0-alpha1 |
+| VCV Pro v2.2.0 | Chorus<br>Compressor<br>Convolver<br>Flanger<br>Phaser<br>Reverb<br> | 2.0.0-beta5 |
+| VCV Recorder v2.0.3 | Recorder | 2.0.0-alpha1 |
+| Venom v2.7.0 | Knob5 | 2.0.0-alpha1 |
+| Vult Compacts v2.0.13 | All | 2.0.0-beta4 |
+| Vult Modules v2.0.13 | All | 2.0.0-beta4 |
+| Vult Mysteries v2.0.13 | All | 2.0.0-beta4 |
+
+
+
