@@ -6,6 +6,12 @@ This is the user guide of the Orestes-One VCV Rack module.
 > [!IMPORTANT]
 > A large proportion of Orestes-One code was directly copied from the Stoermelder plugin-one codebase. Please do not contact stoermelder for support of Orestes-One.  Any issues or bugs in Orestes-One should be reported on this repo, thanks.
 
+## MIDI Connections
+
+Orestes-One needs two pairs of MIDI connections to an Electra-One device, to a data port and the dedicated E1 CTRL port.  The MIDI setup is saved with the module state in each Rack. You can also create a module preset so you can quickly re-apply it when adding Orestes-One to new racks. 
+
+![Orestes-One MIDI Connections](https://github.com/rjsmith/rsbatech-modules/blob/main/images/OrestesOneMIDConnections.png?raw=true "Orestes-One MIDI Connections")
+
 ## Orestes-One Main Context Menu
 ### MIDI-CAT Options
 
