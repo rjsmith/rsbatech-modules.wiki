@@ -1,12 +1,10 @@
-## Factory Mapping Library
-
 The RSBATechModules plugin comes with a [factory mapping library JSON file](https://github.com/rjsmith/rsbatech-modules/blob/main/presets/factory-midimap-library.json). It is used for both Orestes-One and the Pylades modules.  When you first open either module after installing the plugin for the first time, they will copy the factory mapping library into their own user presets folder with the name "mapping-library.json" to get you started.
 
-Updates to the factory library published in new versions of the RSBATechModules plugin can be added to each module's current library file using the 
+Updates to the factory library published in new versions of the RSBATechModules plugin can be added to each module's current library file using the **Import module mappings from factory library** context menu option.
 
 Module Mappings included in the factory mapping file:
 
-| Plugin      | Module | Last updated in Orestes-One version |
+| Plugin      | Module | Last updated in plugin version |
 | ----------- | ------ | ---------------------------- |
 | Airwindows Suite For Rack v2.11.0 | All | 2.0.0-alpha1 |
 | Alright Devices v2.1.0 | All | 2.0.0-alpha1 |
