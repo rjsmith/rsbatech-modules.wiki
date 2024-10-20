@@ -1,5 +1,11 @@
 User guide for the "Pylades" TouchOSC VCVRack preset. This is designed to work with the VCVRack [Pylades module](https://github.com/rjsmith/rsbatech-modules/wiki/Pylades).
 
+## Installation
+
+Download the Pylades TouchOSC preset .tosc file from [the touchosc folder](https://github.com/rjsmith/rsbatech-modules/tree/main/touchosc) in this github repository.
+
+Then copy it onto your TouchOSC device and open it in the TouchOSC app.
+
 ## Getting Connected
 
 The TouchOSC preset needs a 2-way OSC network connection to a Pylades VCVRack module.   
