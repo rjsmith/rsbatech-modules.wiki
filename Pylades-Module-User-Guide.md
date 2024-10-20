@@ -17,3 +17,7 @@ Pylades needs send (to TouchOSC) and receive (from TouchOSC) OSC connections on 
 * **OSC Receiver** = the port on the VCVRack computer that will be used to receive remote OSC messages from TouchOSC. Try something like `8887`.  This port will need to be set as the "Send Port" in the TouchOSC connections tab.
 
 For further help, see the [Getting started - OSC guide](https://hexler.net/touchosc/manual/getting-started-osc) on the TouchOSC website.
+
+## Context Menu
+
+The available commands and features in the Pylades context menu are identical to that of Orestes-One, please [see its module documentation](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#orestes-one-main-context-menu) for details.
