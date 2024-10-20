@@ -37,4 +37,31 @@ If there are more than one page of mapped parameters in the current mapped param
 
 ![Mapped pages](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCMappedPages.png?raw=true "Mapped control pages")
 
+## Actions
+
+### Select
+
+Touching the **Select** button opens the Module Grid page. This shows a grid of mapped VCVRack modules in the current rack patch. Touching any module button will load the mapping for that module.  If there are more than 6x6 mapped modules, use the vertical and horizontal scroll faders to move around the grid.
+
+### Next / Prev
+
+These buttons load the next (moving right along the current rack row) or previous (moving left) mapped module. When reaching the start/end of the row, it wraps round to the previous/next row. 
+
+### Rack
+
+The **Rack** button loads a [Rack - level mapping](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#rack---level-mapping) in the current rack, if specified. This lets you switch between a rack -level mapping and individual module mappings.
+
+### Apply
+
+The **Apply** button remotely presses the Pylades module apply button, switching it into LEARN mode. You can then mouse click on any module in the rack, and if Pylades has a module mapping for it, it will switch the mapping in Pylades and in the TouchOSC preset. 
+
+### Clear
+
+The **Clear** button is useful when creating new module mappings. It resets all display parameter mappings and pages on the TouchOSC preset.
+
+ 
+
+
+
+
 
