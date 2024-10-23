@@ -1,5 +1,9 @@
 User guide for the "Pylades" TouchOSC VCVRack preset. This is designed to work with the VCVRack [Pylades module](https://github.com/rjsmith/rsbatech-modules/wiki/Pylades).
 
+The preset has been tested on both new and old iPad devices:
+* TouchOSC v1.3.5.212 on a 5th Gen iPad Pro (12.9-inch)
+* TouchOSC v1.3.0.202 on an 1st gen iPad Air (the UI colouring is a bit shonky but it all seems to work).
+
 ## Installation
 
 Download the Pylades TouchOSC preset .tosc file from [the touchosc folder](https://github.com/rjsmith/rsbatech-modules/tree/main/touchosc) in this github repository.
