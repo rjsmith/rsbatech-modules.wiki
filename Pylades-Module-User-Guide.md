@@ -18,7 +18,7 @@ Pylades needs send (to TouchOSC) and receive (from TouchOSC) OSC connections on 
 
 For further help, see the [Getting started - OSC guide](https://hexler.net/touchosc/manual/getting-started-osc) on the TouchOSC website.
 
-You can set up and use multiple Pylades (& Orestes-One) modules in the same Rack, as long as you bind to different "OSC Receiver" ports on the VCVRack host computer.
+You can set up and use multiple Pylades modules in the same Rack, to connect to and use multiple TouchOSC devices at the same time, as long as you bind to different "OSC Receiver" ports on the VCVRack host computer.  If you are lucky enough to own an Electra-One, you could use that too!  
 
 ![Multiple modules](https://github.com/rjsmith/rsbatech-modules/blob/main/images/MultipleModules.png)
 
