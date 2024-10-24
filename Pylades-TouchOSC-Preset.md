@@ -79,6 +79,8 @@ Pressing a module button will load the mapping for that module in Pylades, and j
 
 The 8 x 8 window can be moved across the grid up and down and left to right using the grid navigation sliders.
 
+The currently mapped module is highlighted in a different colour.
+
 The Recent Modules list shows the six most recent selected modules, to help quickly jump to those directly.
 
 The bottom right-hand info field shows the current top left-hand window position in the module selection grid. For example "r=5/8,c=1/49" means: The 8x8 window starts on the 5th row of the select grid, and the first column.  There are 8 rows in total, and up to 49 columns (ie. one of the rows has 49 modules on it).  
