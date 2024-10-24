@@ -35,6 +35,8 @@ If versions do not match, the warning turns red and shows "Incompatible Pylades 
 
 ## Control Pages 1 - 6
 
+![TouchOSC control page](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCMixMaster.png?raw=true "Mapped control pages")
+
 The Pylades TouchOSC preset offers six pages of 36 faders, which means you can map up to 216 separate parameters for a single VCVRack module, or 216 Rack - wide parameters.
 
 Each control has a horizontal fader, a LCD showing the mapped parameter name (as reported by the mapped module itself - you don't need to set that up yourself) and the current parameter value, again as reported by the mapped module itself. 
@@ -45,7 +47,7 @@ If you hold down the "Shift" button, you can double tap any mapped fader to send
 
 If there are more than one page of mapped parameters in the current mapped parameters list, the other pages will be highlighted in the page tabs.
 
-![Mapped pages](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCMappedPages.png?raw=true "Mapped control pages")
+![Mapped pages](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCMappedPages.png?raw=true "Select grid page")
 
 ## Actions
 
