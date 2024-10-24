@@ -69,7 +69,19 @@ The **Apply** button remotely presses the Pylades module apply button, switching
 
 The **Clear** button is useful when creating new module mappings. It resets all display parameter mappings and pages on the TouchOSC preset.
 
- 
+## Module Grid Page
+
+![TouchOSC module grid](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCModuleGrid.png?raw=true "Mapped control pages")
+
+The Module Grid page is displayed after pressing the "Selec" action button.  It shows a list of all known mapped modules (as stored in the current Pylades mapping library) in the current rack patch.  The modules are shown in a grid in their correct row order, and in the correct left to right column order. If the mapping library has a mapping for every module in the patch, then the displayed grid will include all those modules, in a 8 x 8 visible window.
+
+Pressing a module button will load the mapping for that module in Pylades, and jump back to Control Page 1 on TouchOSC with the mapped controls ready to be played with.
+
+The 8 x 8 window can be moved across the grid up and down and left to right using the grid navigation sliders.
+
+The Recent Modules list shows the six most recent selected modules, to help quickly jump to those directly.
+
+The bottom right-hand info field shows the current top left-hand window position in the module selection grid. For example "r=5/8,c=1/49" means: The 8x8 window starts on the 5th row of the select grid, and the first column.  There are 8 rows in total, and up to 49 columns (ie. one of the rows has 49 modules on it).  
 
 
 
