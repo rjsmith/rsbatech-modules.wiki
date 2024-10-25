@@ -61,9 +61,10 @@ Typical mapping workflows, in approximate order of increasing complexity and sop
 * Switch between a [Rack patch - level mapping](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#rack---level-mapping) (e.g. some manually mapped Patchmaster modules) and individual module mappings
 * Auto-map all modules in a Rack patch that are not already included in the Orestes-One mapping library
 * Auto-map a single module
-* Manually map a single module (or edit an existing module map), save in the mapping library
+* Manually map a single module (or edit an existing module map), save in the mapping library (**this is the recommended approach to map and save modules to your mapping library**)
 * Manage the mapping library loaded into the O1:
-  * Import mappings from other O1 mapping library JSON files (or the O1 factory library)
+  * Import /overwrite mappings from another O1 mapping library JSON file
+  * Import / overwrite mappings using the RSBATechModules factory mapping library
   * Select a different O1 mapping library file
   * Delete all mappings from the current loaded library file for a given plugin
   * Export all mappings from the current loaded library for a given plugin
