@@ -32,7 +32,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 4. Load the ["VCV Rack 2" preset](https://app.electra.one/preset/4rIzUF8a60kXiYsyvlTN) from the Electra-One Preset Library into a free preset slot on your Electra One controller.  Make sure your Electra-One is connected to your computer via USB.
 
-5. Add the Orestes-One module to a VCVRack patch.
+5. Add the Orestes-One module to a VCVRack patch.  It will automatically load a copy of the factory module mapping library (see the module count in the bottom right-hand corner)
 
 6. Select the four MIDI Ports needed for 2-way communication with your Electra-One controller (the Electra-One USB port names might be different on your computer - they vary between mac, windows and linux):
    - e1 data port input = Electra Port 1 Channel 1
