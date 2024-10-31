@@ -30,8 +30,11 @@ Orestes-One needs two pairs of MIDI connections to an Electra-One device, to a d
 
 | Menu Option | Action |
 | ----------- | ------ |
-| **Automap this rack** | One-click parameter mapping for every module in the VCV Rack patch. See [Automapping](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#automapping) below. |
-| **Map module (select)** | Choose how to add parameters to the active mapping list, then select a module. Its parameters will be added to the mapping list where you can then map to Electra One controls on pages 1-6 of the VCVRack E1 preset |
+| **Automap this rack and save** | One-click parameter mapping for every module in the VCV Rack patch. See [Automapping](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#automapping) below. Mappings are immediately saved into the current module mapping library file (with a "(A)" suffix) |
+| **Map module (select)** | Sub-menu to choose how to add parameters to the active mapping list, then select a module. Its parameters will be added to the mapping list where you can then map to the controls on pages 1-6 of the preset |
+| ** Map module (select) -> Automap and save | All mappable parameters of the next selected module will be automatically mapped and immediately added to the mapping library, in the order in which the module's programmer specified them in the module code |
+| ** Map module (select) -> Clear first | The current active parameter mappings list will be cleared and replaced with the parameters from the next selected module, ready for manual control mapping. **Recommended for manual control to parameter mapping** |
+| ** Map module (select) -> Keep assignments | The parameters from the next selected module will be added to the active mappings list re-using any existing control mappings  |
 | **Add module to library** | This lists the module(s) for parameters in the active mapping list. Selecting one adds the mapped parameters for that module to the [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) |
 | **Save rack - level mapping** | This saves the current mapping list as a special [Rack - level mapping](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#rack---level-mapping) (overwriting an existing rack-level mapping, if defined).  |
 | **Clear Mappings** | Clears the mapping list. Does not affect the Mapping Library |
