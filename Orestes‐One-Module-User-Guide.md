@@ -57,6 +57,8 @@ Orestes-One needs two pairs of MIDI connections to an Electra-One device, to a d
 
 Right-clicking on any row in the main mappings list shows a per-parameter context menu. This lets you add slew and range changes to each mapped parameter.  It is identical to the MIDI-CAT per-parameter menu (except it only handles 14 bit NPRN values 0..16383). 
 
+You can override the normal parameter name with a custom label, which, if set, will be sent and displayed on Electra One instead.  For example, if certain modules report long parameter names, you can shorten the names so they are more readable on the Electra One display.  Custom labels are stored in the module mapping library.
+
 ## Mapping Library 
 
 Orestes-One holds a library of per-module parameter mappings in internal memory. Once loaded, you will be able to control any instances of mapped modules in the current VCVRack patch from your Electra-One. 
