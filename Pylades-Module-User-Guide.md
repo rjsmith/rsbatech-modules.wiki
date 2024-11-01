@@ -24,4 +24,4 @@ You can set up and use multiple Pylades modules in the same Rack, to connect to 
 
 ## Context Menu
 
-The available commands and features in the Pylades context menu are identical to that of Orestes-One, please [see its module documentation](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#orestes-one-main-context-menu) for details.
+The available commands and features in the Pylades context menu and mapping table are identical to that of Orestes-One, please [see its module documentation](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#orestes-one-main-context-menu) for details.
