@@ -2,6 +2,8 @@ This is the documentation of the RSBATechModules Pylades VCV Rack module and rel
 
 The Pylades VCV Rack module provides external VCV Rack parameter control from TouchOSC with two-way display value and control label feedback, remote module switching, automapping etc. It works together with a custom TouchOSC preset called "Pylades", which you must have loaded and connected within TouchOSC running on your controller device.
 
+[First demo and mapping tutorial (Youtube)](https://www.youtube.com/watch?v=Kb1bYARAQpY)
+
 Separate user guide pages for the module and the TouchOSC preset are linked below, followed by a list of main user workflows using them both together. The main idea is that once you have completed any module mapping you need to do for a Rack patch, you can then let go of your mouse and play the patch using only the TouchOSC preset.
 
 * [Pylades TouchOSC Preset User Guide](https://github.com/rjsmith/rsbatech-modules/wiki/Pylades-TouchOSC-Preset)
