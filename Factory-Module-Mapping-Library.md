@@ -6,6 +6,7 @@ Module Mappings included in the factory mapping file:
 
 | Plugin      | Module | Last updated in plugin version |
 | ----------- | ------ | ---------------------------- |
+| 4msCompany v2.0.8 | DualLoopingDelay<br>Ensemble Oscillator | 2.0.0-alpha1 |
 | Airwindows Suite For Rack v2.11.0 | All | 2.0.0-alpha1 |
 | Alright Devices v2.1.0 | All | 2.0.0-alpha1 |
 | Audible Instruments v2.0.0 | All | 2.0.0-alpha1 |
