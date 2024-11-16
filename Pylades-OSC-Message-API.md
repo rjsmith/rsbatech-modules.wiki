@@ -45,9 +45,10 @@ Information for a single mapped module in the current VCVRack patch.
 
 | Name              | Type      | Value             | Notes                                     |
 | ----------------- |:---------:|:-----------------:|-------------------------------------------|
-| ModuleKey         | String    | `'Valley Plateau'`| Plugin + module slugs.                    |
-| ModuleDisplayName | String.   | `'Plateau'`.      | Module display name                       |
-| ModuleY.          | Float.    | `38380`
+| ModuleKey         | String    | `'Valley Plateau'`| Plugin + module slugs                     |
+| ModuleDisplayName | String    | `'Plateau'`       | Module display name                       |
+| ModuleY           | Float     | `38380`.          | Module rack Y - axis (vertical) position. |
+| ModuleX           | Float     | `31560`.          | Module rack X - axis (horizontal) position. |
 
 ```
 ADDRESS(/module/mappedmodule) STRING(Valley Plateau) STRING(Plateau) FLOAT(38380) FLOAT(31560)
