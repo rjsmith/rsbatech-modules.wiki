@@ -1,5 +1,7 @@
 This is the user guide of the Orestes-One VCV Rack module.
 
+Orestes-One enables two-way remote control of a VCVRack patch using MIDI messages together with the related TouchOSC preset.
+
 > [!NOTE]
 > Orestes-One is a customised version of the excellent [MIDI-CAT](https://library.vcvrack.com/Stoermelder-P1/MidiCat) module from stoermelder.  Please see the [MIDI-CAT documentation](https://github.com/stoermelder/vcvrack-packone/blob/v2/docs/MidiCat.md) for more details on its basic mapping operations, per-parameter settings and so on.  This guide focuses on the changes made on top of the MIDI-CAT module that makes it work with the [Electra-One](https://electra.one/) controller.
 
