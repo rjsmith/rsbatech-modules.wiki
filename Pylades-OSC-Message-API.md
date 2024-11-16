@@ -105,6 +105,22 @@ Requests the connected Pylades module changes a controlled parameter value.
 ADDRESS(/fader) INT32(2) INT32(8191)
 ```
 
+### /pylades/apply/rackmapping
+
+Requests the connected Pylades to switch to the saved VCVRack patch rack-level mapping, if there is one, else does nothing.
+
+```
+ADDRESS(/pylades/apply/rackmapping)
+```
+
+### /pylades/apply/modulemapping
+
+Requests the connected Pylades to remotely switch on the "apply" mode, so next mouse click will apply mapped settings for selected module.
+
+```
+ADDRESS(/pylades/apply/modulemapping)
+```
+
 ### /pylades/listmodules
 
 Requests the connected Pylades modules sends a list of all mapped modules in the current VCVRack patch.  Pylades will respond with a series of messages:
@@ -116,13 +132,42 @@ n+1. `/module/endmml`
 ADDRESS(/pylades/listmodules)
 ```
 
+### /pylades/next
+
+Requests that the connected Pylades module skips to the next mapped module on the same row as the current mapped module, moving to the right.  It will wrap round to the left-most module of the next row down, and then back to the left-most module on the first row.
+
+```
+ADDRESS(/pylades/next)
+```
+
+### /pylades/prev
+
+Requests that the connected Pylades module skips to the next mapped module on the same row as the current mapped module, moving to the left.  It will wrap round to the right-most module of the next row up, and then back to the right-most module on the last row.
+
+```
+ADDRESS(/pylades/prev)
+```
+
 ### /pylades/resend
 
-Requests that the connected Pylades module sends the current mapped parameter list (sent By Pylades as individual `/fader` and `/fader/info` messages).
+Requests that the connected Pylades module sends the current mapped parameter list (sent by Pylades as individual `/fader` and `/fader/info` messages).
 
 ```
 ADDRESS(/pylades/resend)
 ```
+
+### /pylades/resetparam
+
+Requests that the connected Pylades module triggers the indicated parameter ID to reset its value (to whatever the module's developer has set as the default value)
+
+| Name          | Type      | Value         | Notes                                          |
+| ------------- |:---------:|:-------------:|------------------------------------------------|
+| Id            | Integer   | `4`           | Id of mapped OSC controller                    |
+
+```
+ADDRESS(/pylades/resetparam) INT32(4)
+```
+
 
 ### /pylades/select
 
