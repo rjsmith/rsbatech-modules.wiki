@@ -14,7 +14,7 @@ Sends mapped parameter control value as a 14-bit integer range 0..16535
 | Value         | Integer   | `'5461'`      | Value of controlled parameter as 14bit integer |
 
 ```
-ADDRESS(/fader) INT32(0) INT32(5461
+ADDRESS(/fader) INT32(0) INT32(5461)
 ```
 
 ### /fader/info
@@ -31,6 +31,36 @@ Sends extended parameter information for display on the OSC Controller.
 ADDRESS(/fader/info) INT32(2) STRING(0 ) STRING(Pulse width)
 ```
 
+### /module/endmml
+
+Marks the completion of the list of mapped modules in the current VCVRack patch
+
+```
+ADDRESS(/module/endmml)
+```
+
+### /module/mappedmodule
+
+Information for a single mapped module in the current VCVRack patch.
+
+| Name              | Type      | Value             | Notes                                     |
+| ----------------- |:---------:|:-----------------:|-------------------------------------------|
+| ModuleKey         | String    | `'Valley Plateau'`| Plugin + module slugs.                    |
+| ModuleDisplayName | String.   | `'Plateau'`.      | Module display name                       |
+| ModuleY.          | Float.    | `38380`
+
+```
+ADDRESS(/module/mappedmodule) STRING(Valley Plateau) STRING(Plateau) FLOAT(38380) FLOAT(31560)
+```
+
+### /module/startmml
+
+Marks to commencement of sending a list of mapped modules in the current VCVRack patch
+
+```
+ADDRESS(/module/startmml)
+```
+
 ### /pylades/version
 
 Reports the RSBATechModules VCVRack plugin version
@@ -45,9 +75,33 @@ ADDRESS(/pylades/version) STRING(2.1.0)
 
 ## To Pylades VCVRack from OSC Controller
 
+### /fader
+
+Requests the connected Pylades module changes a controlled parameter value.
+
+| Name          | Type      | Value         | Notes                                          |
+| ------------- |:---------:|:-------------:|------------------------------------------------|
+| Id            | Integer   | `1`           | Id of mapped OSC controller                    |
+| Value         | Integer   | `'5461'`      | Value of controlled parameter as 14bit integer |
+
+```
+ADDRESS(/fader) INT32(2) INT32(8191)
+```
+
+### /pylades/listmodules
+
+Requests the connected Pylades modules sends a list of all mapped modules in the current VCVRack patch.  Pylades will respond with a series of messages:
+1. `/module/startmml`
+1..n. `/module/mappedmodule`
+n+1. `/module/endmml`
+
+```
+ADDRESS(/pylades/listmodules)
+```
+
 ### /pylades/resend
 
-Requests that the connected Pylades module sends the current mapped parameter list (sent By Pylades as individual ```/fader``` and ```/fader/info``` messages).
+Requests that the connected Pylades module sends the current mapped parameter list (sent By Pylades as individual `/fader` and `/fader/info` messages).
 
 ```
 ADDRESS(/pylades/resend)
