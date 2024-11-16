@@ -31,6 +31,22 @@ Sends extended parameter information for display on the OSC Controller.
 ADDRESS(/fader/info) INT32(2) STRING(0 ) STRING(Pulse width)
 ```
 
+### /module/changing
+
+Marks the start of a series of `/fader` and `fader/info` messages sending all the parameter values of a newly selected module.
+
+| Name              | Type      | Value             | Notes                                     |
+| ----------------- |:---------:|:-----------------:|-------------------------------------------|
+| ModuleName        | String    | `'Clocked'`.      | module slug.                              |
+| ModuleDisplayName | String    | `'Impromptu Clocked'` | Module display name                   |
+| ModuleY           | Float     | `38380`           | Module rack Y - axis (vertical) position  |
+| ModuleX           | Float     | `29715`           | Module rack X - axis (horizontal) position  |
+| MaxControllerId   | Integer   | `'27'`            | Highest controller id in the module's mapped parameters |
+
+```
+STRING(Clocked) STRING(Impromptu Clocked) FLOAT(38380) FLOAT(29715) INT32(27)
+```
+
 ### /module/endmml
 
 Marks the completion of the list of mapped modules in the current VCVRack patch
@@ -47,8 +63,8 @@ Information for a single mapped module in the current VCVRack patch.
 | ----------------- |:---------:|:-----------------:|-------------------------------------------|
 | ModuleKey         | String    | `'Valley Plateau'`| Plugin + module slugs                     |
 | ModuleDisplayName | String    | `'Plateau'`       | Module display name                       |
-| ModuleY           | Float     | `38380`.          | Module rack Y - axis (vertical) position. |
-| ModuleX           | Float     | `31560`.          | Module rack X - axis (horizontal) position. |
+| ModuleY           | Float     | `38380`           | Module rack Y - axis (vertical) position  |
+| ModuleX           | Float     | `31560`           | Module rack X - axis (horizontal) position  |
 
 ```
 ADDRESS(/module/mappedmodule) STRING(Valley Plateau) STRING(Plateau) FLOAT(38380) FLOAT(31560)
@@ -106,6 +122,19 @@ Requests that the connected Pylades module sends the current mapped parameter li
 
 ```
 ADDRESS(/pylades/resend)
+```
+
+### /pylades/select
+
+Requests the connected Pylades module changes the current mapped module to the module located at the given Y , X position in the VCVRack patch
+
+| Name          | Type      | Value         | Notes                                          |
+| ------------- |:---------:|:-------------:|------------------------------------------------|
+| ModuleY       | Float     | `38380`       | Module rack Y - axis (vertical) position  |
+| ModuleX       | Float     | `29715`       | Module rack X - axis (vertical) position  |
+
+```
+ADDRESS(/pylades/select) FLOAT(38380) FLOAT(29715)
 ```
 
 ### /pylades/version
