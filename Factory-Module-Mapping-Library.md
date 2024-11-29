@@ -1,6 +1,6 @@
 The RSBATechModules plugin comes with a [factory mapping library JSON file](https://github.com/rjsmith/rsbatech-modules/blob/main/presets/factory-midimap-library.json). It is used for both Orestes-One and the Pylades modules.  When you first open either module after installing the plugin for the first time, they will copy the factory mapping library into their own user presets folder with the name "mapping-library.json" to get you started.
 
-Updates to the factory library published in new versions of the RSBATechModules plugin can be added to each module's current library file using the **Import module mappings from factory library** context menu option.
+Updates to the factory library published in new versions of the RSBATechModules plugin can be added to each module's current library file using the **Import module mappings from factory library** context menu option.  Alternatively, you can also import individual plugin factory mapping files, stored in the RSBATechModules installation "presets" folder. 
 
 Module Mappings included in the factory mapping file:
 
@@ -10,19 +10,19 @@ Module Mappings included in the factory mapping file:
 | Airwindows Suite For Rack v2.11.0 | All | 2.0.0-alpha1 |
 | Alright Devices v2.1.0 | All | 2.0.0-alpha1 |
 | Audible Instruments v2.0.0 | All | 2.0.0-alpha1 |
-| Befaco v2.7.1 | All | 2.0.0-alpha1 |
+| Befaco v2.8.2 | All | 2.1.1 |
 | Bogaudio v2.4.45 | All | 2.0.0-beta2 |
 | ChowDSP v2.0.1 | All | 2.0.0-beta3 |
 | CV Funk v2.0.8 | Pressed Duck | 2.0.0-beta6 |
 | Doepfer v2.0.3 | A-124 VCF5 Wasp Filter | 2.0.0-alpha1 |
 | FLAG Free v2.2.5 | All | 2.0.0-beta3 |
 | Flag Prism Of Perception v2.0.4 | All | v2.0.0-beta3 |
-| Hetrick v2.4.1 | All | v2.1.0 |
+| Hetrick v2.5.0 | All | v2.1.1 |
 | Impromptu v2.4.3 | Clkd<br>Clocked | 2.0.0-alpha1 |
 | Instruō v2.1.0 | All | 2.0.0-beta7 |
 | Mindmeld v2.4.0 | AuxSpander<br>AuxSpanderJr<br>BassMaster<br>BassMasterJr<br>EqMaster<br>MasterChannel<br>Mixmaster<br>MixMasterJr | 2.0.0-alpha1 |
 | Minimal Friction v2.1.0 | Kanon | 2.0.0-beta3 |
-| NANO Modules v2.3.6 | All | 2.0.0-beta3 |
+| NANO Modules v2.3.8.2 | All | 2.1.1 |
 | Nonlinear Circuits v2.2.0 | All | 2.0.0-beta3 | 
 | ProkModular v2.0.3 | All | 2.0.0-beta5 |
 | Sapphire v2.5.2 | All | 2.0.0-beta8 |
