@@ -11,7 +11,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 * [Electra-One VCVRack preset user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-VCVRack-Preset-User-Guide)
 
 > [!WARNING]
-> *10 Dec 2024+* The "VCV Rack 2" Electra One preset will ONLY work with firmware 4.0 or above.
+> *10 Dec 2024+* The "VCV Rack 2" Electra One MK II preset will ONLY work with firmware 4.0 or above.
 > *10 Dec 2024+* Please install the [latest 4.0.0 beta firmware](https://forum.electra.one/t/v4-0-testing-was-v3-7/3219) before trying to run this preset. 
 
 ## Getting Started
