@@ -12,7 +12,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 > [!WARNING]
 > *10 Dec 2024+* The "VCV Rack 2" Electra One MK II preset will ONLY work with firmware 4.0 or above.
-> *10 Dec 2024+* Please install the [latest 4.0.0 beta firmware](https://forum.electra.one/t/v4-0-testing-was-v3-7/3219) before trying to run this preset. 
+> Please install the [latest 4.0.0 beta firmware](https://forum.electra.one/t/v4-0-testing-was-v3-7/3219) before trying to run this preset. 
 
 ## Getting Started
 
