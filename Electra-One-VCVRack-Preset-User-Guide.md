@@ -1,4 +1,4 @@
-User guide for the Electra One VCVRack preset. This is designed to work with the VCVRack [Orestes-One module](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One).
+User guide for the Electra One Mk II VCVRack preset. This is designed to work with the VCVRack [Orestes-One module](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One).
 
 ## Getting Connected
 
