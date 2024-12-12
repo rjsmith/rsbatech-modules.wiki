@@ -27,7 +27,7 @@ Module Mappings included in the factory mapping file:
 | ProkModular v2.0.3 | All | 2.0.0-beta5 |
 | Sapphire v2.5.2 | All | 2.0.0-beta8 |
 | Squinktronix v2.2.6 | All | 2.0.0-beta8 |
-| Stochastic Telegraph v2.0.17 | Drifter<br>Fuse<br>Memory<br>Ruminate<br>Fixation>br>Embellish<br>Venn | 2.0.0-beta6 |
+| Stochastic Telegraph v2.0.17 | Drifter<br>Fuse<br>Memory<br>Ruminate<br>Fixation<br>Embellish<br>Venn | 2.0.0-beta6 |
 | SurgeXT v2.2.4.0 | All | 2.0.0-beta6 |
 | Synthesizers.com v2.0.0 | All | v2.0.0-beta7 |
 | Valley v2.4.5 | All | 2.0.0-beta3 |
