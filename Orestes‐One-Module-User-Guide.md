@@ -53,6 +53,7 @@ Orestes-One needs two pairs of MIDI connections to an Electra-One device, to a d
 | **Import module mappings from factory library** | Import mappings from the Orestes-One [factory mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Factory-Module-Mapping-Library) file |
 | **Save mapping library...** | Manually save the loaded mapping library to a mapping library JSON file |
 | **Change mapping library** | Select a different mapping library JSON file to load into Orestes-One |
+| **Create empty mapping library file...** | Start again with an new empty mapping library file, letting you curate a subset of module mappings e.g. for a specific VCVRack patch |
 | _mapping library filename_ | Shows the filename of the current loaded [Mapping Library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#mapping-library) JSON file |
 
 ## Orestes-One Mapping List Context Menu
