@@ -51,6 +51,8 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 
 8. After a few seconds, the Pylades TouchOSC preset should switch to show the current mapped controls, if any, on the Pylades module, else you will see an empty control page.
 
+Now explore the control and mapping features in the [TouchOSC preset](https://github.com/rjsmith/rsbatech-modules/wiki/Pylades-TouchOSC-Preset#control-pages-1---6) and in the [Pylades VCVRack module](https://github.com/rjsmith/rsbatech-modules/wiki/Pylades-Module-User-Guide).
+
 
 > [!WARNING]
 > The Pylades module and the TouchOSC preset have a built-in version check.
