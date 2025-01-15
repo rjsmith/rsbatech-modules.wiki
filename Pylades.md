@@ -14,7 +14,10 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 
 1. Until / unless Pylades is added to the VCVRack Library, you will need to install it yourself using a [pre-built installer](https://github.com/rjsmith/rsbatech-modules/releases) available in this git repository.  See the repo README for instructions on how to [install the pre-built binaries](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#installation-from-repo---built-installers) or [compile and install](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#building--installation-from-source-code) yourself.
 
-2. (Until the VCV Rack 2 preset is available on PatchStorage) Download and open the latest Pylades TouchOSC preset in [this repository touchosc folder](https://github.com/rjsmith/rsbatech-modules/tree/main/touchosc).
+2. Download and open the latest version Pylades TouchOSC preset in [this repository touchosc folder](https://github.com/rjsmith/rsbatech-modules/tree/main/touchosc).  Currently there are two otherwise identical preset variants, depending on what style of control you prefer:
+
+* ```Pylades-knobs v2.x.x.tosc``` - knobs needing vertical finger movements (easier to move two or more controls at the same time I think)
+* ```Pylades v2.x.x.tosc``` - short-throw horizontal faders needing horizontal finger movements
 
 3. Add the Pylades module to a VCVRack patch (from the RSBATechModules plugin).
 
@@ -44,9 +47,9 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 
 ![Pylades OSC connection](https://github.com/rjsmith/rsbatech-modules/blob/main/images/PyladesOSCSenderReceiver.png?raw=true "Pylades OSC connections")
 
-7. Click the Pylades OSC Sender and OSC Receiver buttons to enable the connections - both buttons should light up green.
+7. Click the Pylades OSC Sender and OSC Receiver buttons to enable the connections after making changes - both buttons should light up green.
 
-8. After a few seconds, the Pylades TouchOSC preset will switch to show the mapped controls, if any, on the Pylades module.
+8. After a few seconds, the Pylades TouchOSC preset should switch to show the current mapped controls, if any, on the Pylades module, else you will see an empty control page.
 
 
 > [!WARNING]
