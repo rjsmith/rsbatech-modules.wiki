@@ -6,7 +6,7 @@ The preset has been tested on both new and old iPad devices:
 
 ## Installation
 
-Download the Pylades TouchOSC preset .tosc file from [the touchosc folder](https://github.com/rjsmith/rsbatech-modules/tree/main/touchosc) in this github repository.
+Download a Pylades TouchOSC preset .tosc file from [the touchosc folder](https://github.com/rjsmith/rsbatech-modules/tree/main/touchosc) in this github repository.
 
 Then copy it onto your TouchOSC device and open it in the TouchOSC app.
 
