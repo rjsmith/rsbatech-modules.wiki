@@ -1,10 +1,10 @@
-The RSBATechModules plugin comes with a [factory mapping library JSON file](https://github.com/rjsmith/rsbatech-modules/blob/main/presets/factory-midimap-library.json). It is used for both Orestes-One and the Pylades modules.  When you first open either module after installing the plugin for the first time, they will copy the factory mapping library into their own user presets folder with the name "mapping-library.json" to get you started.
+The RSBATechModules plugin comes with a [factory mapping library JSON file](https://github.com/rjsmith/rsbatech-modules/blob/main/presets/factory-midimap-library.json) (and plugin-specific mini-library files). They are compatible with both Orestes-One and the Pylades modules.  When you first open either module after installing the plugin for the first time, they will copy the factory mapping library into their own user presets folder with the name "mapping-library.json" to get you started.
 
 Updates to the factory library published in new versions of the RSBATechModules plugin can be added to each module's current library file using the **Import module mappings from factory library** context menu option.  Alternatively, you can also import individual plugin factory mapping files, stored in the RSBATechModules installation "presets" folder. 
 
 Module Mappings included in the factory mapping file:
 
-| Plugin      | Module | Last updated in plugin version |
+| Plugin      | Module | Last updated in RSBATechModules plugin version |
 | ----------- | ------ | ---------------------------- |
 | 4msCompany v2.0.8 | DualLoopingDelay<br>Ensemble Oscillator | 2.0.0-alpha1 |
 | Airwindows Suite For Rack v2.11.0 | All | 2.0.0-alpha1 |
