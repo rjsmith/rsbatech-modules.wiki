@@ -90,6 +90,6 @@ The E1 VCVRack preset implements extra functions by tapping different combinatio
 | Single tap pots 5,6,12 together | Remotely sets Orestes-One to "Apply" mode - click on a module in VCVRack to switch the mapping to it |
 
 
-## Pages 7 - 11
+## Pages 7 - 10
 
 For now, these pages are left empty, reserved for future use. Maybe for custom controls, x / y grids etc.
