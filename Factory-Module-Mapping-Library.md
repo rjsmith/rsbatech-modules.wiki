@@ -14,16 +14,19 @@ Module Mappings included in the factory mapping file:
 | Bogaudio v2.4.45 | All | 2.0.0-beta2 |
 | ChowDSP v2.0.1 | All | 2.0.0-beta3 |
 | CV Funk v2.0.8 | Pressed Duck | 2.0.0-beta6 |
+| Cytomic v2.0.6 | CF-100 Filter | 2.1.4 |
 | Doepfer v2.0.3 | A-124 VCF5 Wasp Filter | 2.0.0-alpha1 |
 | FLAG Free v2.2.5 | All | 2.0.0-beta3 |
 | Flag Prism Of Perception v2.0.4 | All | v2.0.0-beta3 |
 | Hetrick v2.5.0 | All | v2.1.1 |
 | Impromptu v2.4.3 | Clkd<br>Clocked | 2.0.0-alpha1 |
 | Instruō v2.1.0 | All | 2.0.0-beta7 |
+| Jasmine & Olive Trees v2.0.2 | All | 2.1.4 |
 | Mindmeld v2.4.0 | AuxSpander<br>AuxSpanderJr<br>BassMaster<br>BassMasterJr<br>EqMaster<br>MasterChannel<br>Mixmaster<br>MixMasterJr | 2.0.0-alpha1 |
 | Minimal Friction v2.1.0 | Kanon | 2.0.0-beta3 |
 | NANO Modules v2.3.8.2 | All | 2.1.1 |
 | Nonlinear Circuits v2.2.0 | All | 2.0.0-beta3 | 
+| NYSTHI v2.4.23 | Wormholizer<br>Simpliciter + Expander | v2.1.4
 | ProkModular v2.0.3 | All | 2.0.0-beta5 |
 | Sapphire v2.5.2 | All | 2.0.0-beta8 |
 | Squinktronix v2.2.6 | All | 2.0.0-beta8 |
