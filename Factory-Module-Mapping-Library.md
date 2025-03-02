@@ -6,14 +6,15 @@ Module Mappings included in the factory mapping file:
 
 | Plugin      | Module | Last updated in RSBATechModules plugin version |
 | ----------- | ------ | ---------------------------- |
-| 4msCompany v2.0.8 | DualLoopingDelay<br>Ensemble Oscillator | 2.0.0-alpha1 |
+| 4msCompany v2.0.11 | All | 2.1.5 |
 | Airwindows Suite For Rack v2.11.0 | All | 2.0.0-alpha1 |
 | Alright Devices v2.1.0 | All | 2.0.0-alpha1 |
 | Audible Instruments v2.0.0 | All | 2.0.0-alpha1 |
+| Bastl Pizza v2.1.1 | All | 2.1.5 |
 | Befaco v2.8.2 | All | 2.1.1 |
 | Bogaudio v2.4.45 | All | 2.0.0-beta2 |
 | ChowDSP v2.0.1 | All | 2.0.0-beta3 |
-| CV Funk v2.0.8 | Pressed Duck | 2.0.0-beta6 |
+| CV Funk v2.0.12 | All | 2.1.5 |
 | Cytomic v2.0.6 | CF-100 Filter | 2.1.4 |
 | Doepfer v2.0.3 | A-124 VCF5 Wasp Filter | 2.0.0-alpha1 |
 | FLAG Free v2.2.5 | All | 2.0.0-beta3 |
