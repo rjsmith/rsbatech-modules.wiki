@@ -18,7 +18,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 1. Until / unless the RSBATechModules VCVRack plugin is added to the VCVRack Library, you will need to install it yourself using a [pre-built installer](https://github.com/rjsmith/rsbatech-modules/releases) available in this git repository.  See the repo README for instructions on how to [install the pre-built binaries](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#installation-from-repo---built-installers) or [compile and install](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#building--installation-from-source-code) yourself.
 
-2. Make sure you running Electra One MK II firmware v4.0.0 (current beta) or above.
+2. Make sure you running Electra One MK II firmware **v4.0.0n** (current beta) or above.
 
 3. (**Needed until the Electra-One MK II firmware 4.0 is available and the [app.electra](https://app.electra.one/electra) "Controller" page provides direct access to this setting**) Paste this into the Development Sandbox browser page to disable Electra One's automated "reset to default" action when you double tap a pot (it interferes with the reset value command sent to the Orestes One module by the VCV Rack preset, making it almost unusable):
 
