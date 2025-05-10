@@ -47,7 +47,13 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 11. Electra-One switches to Page 1. You can now start adjusting any of the first 36 controls which will immediately change the mapped VCVrack module parameter.
 
+## More Information:
+
 See [Pages 1-6](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-VCVRack-Preset-User-Guide#pages-1---6) for more details on how to use and navigate around the VCVRack patch. 
+
+See [Settings Page (Page 11 of the preset](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-VCVRack-Preset-User-Guide#page-11-settings) for some VCVRack preset - specific configuration options that can be saved to (& reloaded from) the device.
+
+See the [Orestes One VCVRack module user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide) for details on how to map VCVRack patches and modules, how to use the extensive factory module mapping library etc.
  
 ## Mapping Workflows
 
