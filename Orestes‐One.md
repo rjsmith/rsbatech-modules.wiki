@@ -11,58 +11,21 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 * [Electra-One VCVRack preset user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-VCVRack-Preset-User-Guide)
 
 > [!WARNING]
-> *10 Dec 2024+* The "VCV Rack 2" Electra One MK II preset will ONLY work with firmware 4.0 or above.
-> Please install the [latest 4.0.0 beta firmware](https://forum.electra.one/t/v4-0-testing-was-v3-7/3219) before trying to run this preset. 
+> **10 May 2025** The "VCV Rack 2" preset will ONLY work with firmware **4.0** or above running on an **Electra One MK II** (sorry MK I owners, see [this post](https://community.vcvrack.com/t/beta-rsbatechmodules-plugin-module-remote-control-with-touchosc-or-the-electra-one-midi-controller/23599/4) on the VCVRack forum).
 
 ## Getting Started
 
 1. Until / unless the RSBATechModules VCVRack plugin is added to the VCVRack Library, you will need to install it yourself using a [pre-built installer](https://github.com/rjsmith/rsbatech-modules/releases) available in this git repository.  See the repo README for instructions on how to [install the pre-built binaries](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#installation-from-repo---built-installers) or [compile and install](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#building--installation-from-source-code) yourself.
 
-2. Make sure you running Electra One MK II firmware **v4.0.0n** (current beta) or above.
+2. Make sure you running Electra One MK II firmware **v4.0.0** or above.
 
-3. (**Needed until the Electra-One MK II firmware 4.0 is available and the [app.electra](https://app.electra.one/electra) "Controller" page provides direct access to this setting**) Paste this into the Development Sandbox browser page to disable Electra One's automated "reset to default" action when you double tap a pot (it interferes with the reset value command sent to the Orestes One module by the VCV Rack preset, making it almost unusable):
+3. To improve your experience of using the VCVRack preset on Electra One, I recommend to change these device configuration settings (either from the [https://app.electra.one/electra/](app.electra.one/electra/) Configuration tab, or on the device itself ([https://docs.electra.one/userguide/settings.html]("Settings" page)):
 
-```
-{
-  "uiFeatures": {
-    "controlDoubleClickAction": "none"
-  }
-}
-```
-This preset also uses the new [v4.0 Preset Menu feature](https://forum.electra.one/t/v4-0-testing-was-v3-7/3219/72), so it is recommended to also configure a custom hardware button layout that includes the ```openPresetMenu``` action (you can also access the same preset actions using multi-pot touches).  eg:
+    - "User Interface" -> Control tap actions -> Double-tap action = "None" (The VCVRack preset does not use local default values for mapped controls, instead it optionally allows you to double-tap to send a "set to default" command to the mapped control in the VCvRack module itself).
 
-```
-{
-  "version": 2,
-   "uiFeatures": {
-    "controlDoubleClickAction": "none"
-  },
-  "hardware": {
-    "useDefaultLayout": false,
-    "usePotTouchShortcuts": true,
-    "buttons": {
-      "leftTop": {
-        "primary": "switchControlSetPrev"
-      },
-      "leftMiddle": {
-        "primary": "switchControlSetNext"
-      },
-      "leftBottom": {
-        "primary": "openPresetMenu"
-      },
-      "rightTop": {
-        "primary": "togglePerformancePage"
-      },
-      "rightMiddle": {
-        "primary": "openPresetsMenu"
-      },
-      "rightBottom": {
-        "primary": "openPagesMenu"
-      }
-    }
-  }
-}
-``` 
+    - This preset also uses the new [v4.0 Preset Menu feature](https://docs.electra.one/userguide/presetmenu.html) to give quick access to secondary mapping and module navigation actions, so it is recommended to also configure a hardware button that is set to the ```Open Preset Menu``` action, e.g:
+ 
+      <img width="503" alt="image" src="https://github.com/user-attachments/assets/b56b2462-7361-47b7-9881-5791eca80e20" />
 
 4. Load the ["VCV Rack 2" preset](https://app.electra.one/preset/4rIzUF8a60kXiYsyvlTN) from the Electra-One Preset Library into a free preset slot on your Electra One controller.  Make sure your Electra-One is connected to your computer via USB.
 
@@ -78,7 +41,7 @@ This preset also uses the new [v4.0 Preset Menu feature](https://forum.electra.o
 
 8. The Electra-One "VCV Rack 2" preset should briefly show "Searching for compatible Orestes-One..." on Page 1, then display the current parameter mappings in the Orestes-One module. If there are none, this will just show a page with unmapped controllers.
 
-9. Press pots 7,8 & 9 together (or press the Electra-One  **[MENU]** button and select Page 12 "Select Module").
+9. Press the Electra-One  **[MENU]** button and select Page 12 "Select Module".
 
 10. Page 12 "SELECT Module" will display any pre-mapped modules in your VCVRack patch that is in the loaded mapping library.  Press a module  button control on the Electra-One display to load that mapping into Orestes-One. 
 
