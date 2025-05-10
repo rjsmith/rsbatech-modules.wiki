@@ -23,7 +23,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
     - "User Interface" -> Control tap actions -> Double-tap action = "None" (The VCVRack preset does not use local default values for mapped controls, instead it optionally allows you to double-tap to send a "set to default" command to the mapped control in the VCvRack module itself).
 
-    - This preset also uses the new [v4.0 Preset Menu feature](https://docs.electra.one/userguide/presetmenu.html) to give quick access to secondary mapping and module navigation actions, so it is recommended to also configure a hardware button that is set to the ```Open Preset Menu``` action.  You can slso just swipe down ferom the left side of the screen (see the [Electra One documentation](https://docs.electra.one/userguide/presetmenu.html#accessing-preset-menu) for more details), e.g:
+    - This preset also uses the new [v4.0 Preset Menu feature](https://docs.electra.one/userguide/presetmenu.html) to give quick access to secondary mapping and module navigation actions, so it is recommended to also configure a hardware button that is set to the ```Open Preset Menu``` action.  You can also just swipe down from the left side of the screen (see the [Electra One documentation](https://docs.electra.one/userguide/presetmenu.html#accessing-preset-menu) for more details), e.g:
  
       <img width="503" alt="image" src="https://github.com/user-attachments/assets/b56b2462-7361-47b7-9881-5791eca80e20" />
 
