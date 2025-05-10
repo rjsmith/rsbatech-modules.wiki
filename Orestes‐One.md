@@ -47,7 +47,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 11. Electra-One switches to Page 1. You can now start adjusting any of the first 36 controls which will immediately change the mapped VCVrack module parameter.
 
-## More Information:
+## More Information
 
 See [Pages 1-6](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-VCVRack-Preset-User-Guide#pages-1---6) for more details on how to use and navigate around the VCVRack patch. 
 
