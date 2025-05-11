@@ -25,10 +25,13 @@ Module Mappings included in the factory mapping file:
 | Jasmine & Olive Trees v2.0.2 | All | 2.1.4 |
 | Mindmeld v2.4.0 | AuxSpander<br>AuxSpanderJr<br>BassMaster<br>BassMasterJr<br>EqMaster<br>MasterChannel<br>Mixmaster<br>MixMasterJr | 2.0.0-alpha1 |
 | Minimal Friction v2.1.0 | Kanon | 2.0.0-beta3 |
-| NANO Modules v2.3.8.2 | All | 2.1.1 |
+| Moffenzeef v2.0.3 | All | 2.1.6 |
+| NANO Modules v2.3.9 | All | 2.1.6 |
 | Nonlinear Circuits v2.2.0 | All | 2.0.0-beta3 | 
+| Nullpath v2.0.1 | All | 2.1.6 |
 | NYSTHI v2.4.23 | Wormholizer<br>Simpliciter + Expander | v2.1.4
 | ProkModular v2.0.3 | All | 2.0.0-beta5 |
+| Sanguine Mutants v2.6.6 | All | 2.1.6 |
 | Sapphire v2.5.2 | All | 2.0.0-beta8 |
 | Squinktronix v2.2.6 | All | 2.0.0-beta8 |
 | Stochastic Telegraph v2.0.17 | Drifter<br>Fuse<br>Memory<br>Ruminate<br>Fixation<br>Embellish<br>Venn | 2.0.0-beta6 |
