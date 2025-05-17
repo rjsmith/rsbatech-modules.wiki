@@ -8,7 +8,7 @@ External VCV Rack parameter control from [TouchOSC](https://hexler.net/touchosc)
 
 | ![Pylades](https://github.com/rjsmith/rsbatech-modules/blob/main/images/PyladesModule.png?raw=true "Pylades")  | ![TouchOSC](https://github.com/rjsmith/rsbatech-modules/blob/main/images/TouchOSCMixMaster.png?raw=true "TouchOSC")  | 
 
-## [Orestes-One](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One)
+## [Orestes-One](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Overview)
 
 External VCV Rack parameter control from the [Electra-One MIDI controller](https://electra.one/) with two-way display value and control label feedback, remote module switching, automapping.
 
