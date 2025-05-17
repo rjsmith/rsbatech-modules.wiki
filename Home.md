@@ -2,7 +2,7 @@
 
 This is the user documentation for VCV Rack modules included in the RSBATechModules VCV Rack Plugin.  Click on the title to each module listed below to view its own documentation.
 
-## [Pylades](https://github.com/rjsmith/rsbatech-modules/wiki/Pylades)
+## [Pylades](https://github.com/rjsmith/rsbatech-modules/wiki/Pylades-Overview)
 
 External VCV Rack parameter control from [TouchOSC](https://hexler.net/touchosc) with two-way display value and control label feedback, remote module switching, automapping.
 
