@@ -3,8 +3,7 @@ User guide for the Electra One Mk II VCVRack preset. This is designed to work wi
 ## Getting Connected
 
 > [!WARNING]
-> *30 Mar 2025+* The "VCV Rack 2" Electra One MK II preset will ONLY work with firmware 4.0 or above.
-> Please install the [latest 4.0.0n or above beta firmware](https://forum.electra.one/t/v4-0-testing-was-v3-7/3219/174) before trying to run this preset. 
+> *25 May 2025+* The "VCV Rack 2" Electra One MK II preset will ONLY work with firmware 4.0 or above.  It will not work on Electra One MK I devices, sorry.
 
 When the VCVRack E1 preset is first opened, it will start sending a custom (MIDI sysex) polling command every few seconds looking for an Orestes-One VCVRack module to receive and respond with its plugin version.  Page 1 of the preset shows a group with "Searching for compatible Orestes-One". 
 
