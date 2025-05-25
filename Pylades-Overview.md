@@ -12,7 +12,7 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 
 ## Getting Started
 
-1. Until / unless Pylades is added to the VCVRack Library, you will need to install it yourself using a [pre-built installer](https://github.com/rjsmith/rsbatech-modules/releases) available in this git repository.  See the repo README for instructions on how to [install the pre-built binaries](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#installation-from-repo---built-installers) or [compile and install](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#building--installation-from-source-code) yourself.
+1. Install the Pylades module from the [VCVRack library](https://library.vcvrack.com/RSBATechModules/Pylades).
 
 2. Download and open the latest version Pylades TouchOSC preset in [this repository touchosc folder](https://github.com/rjsmith/rsbatech-modules/tree/main/touchosc).  Currently there are two otherwise identical preset variants, depending on what style of control you prefer:
 
