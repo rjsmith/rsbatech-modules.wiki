@@ -1,5 +1,9 @@
 User guide for the Electra One Mk II VCVRack preset. This is designed to work with the VCVRack [Orestes-One module](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One).
 
+## Install
+
+Install the ["VCV Rack 2" preset](https://app.electra.one/preset/4rIzUF8a60kXiYsyvlTN) from the Electra One preset library.
+
 ## Getting Connected
 
 > [!WARNING]
