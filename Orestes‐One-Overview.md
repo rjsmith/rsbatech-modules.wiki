@@ -15,7 +15,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 ## Getting Started
 
-1. Until / unless the RSBATechModules VCVRack plugin is added to the VCVRack Library, you will need to install it yourself using a [pre-built installer](https://github.com/rjsmith/rsbatech-modules/releases) available in this git repository.  See the repo README for instructions on how to [install the pre-built binaries](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#installation-from-repo---built-installers) or [compile and install](https://github.com/rjsmith/rsbatech-modules?tab=readme-ov-file#building--installation-from-source-code) yourself.
+1. Install the Orestes-One module from the [VCVRack library](https://library.vcvrack.com/RSBATechModules/OrestesOne)
 
 2. Make sure you running Electra One MK II firmware **v4.0.0** or above.
 
