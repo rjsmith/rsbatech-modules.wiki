@@ -13,6 +13,7 @@ Module Mappings included in the factory mapping file:
 | Bastl Pizza v2.1.1 | All | 2.1.5 |
 | Befaco v2.8.2 | All | 2.1.1 |
 | Bogaudio v2.4.45 | All | 2.0.0-beta2 |
+| Cella v2.9.0 | All | v2.1.8 |
 | ChowDSP v2.0.1 | All | 2.0.0-beta3 |
 | CV Funk v2.0.12 | All | 2.1.5 |
 | Cytomic v2.0.6 | CF-100 Filter | 2.1.4 |
@@ -26,6 +27,7 @@ Module Mappings included in the factory mapping file:
 | Mindmeld v2.4.0 | AuxSpander<br>AuxSpanderJr<br>BassMaster<br>BassMasterJr<br>EqMaster<br>MasterChannel<br>Mixmaster<br>MixMasterJr | 2.0.0-alpha1 |
 | Minimal Friction v2.1.0 | Kanon | 2.0.0-beta3 |
 | Moffenzeef v2.0.3 | All | 2.1.6 |
+| MUS-X v2.1.1 | All<br>NB: Set the "Mod Matrix" module's "Latch buttons" context option = true | 2.1.8 |
 | NANO Modules v2.3.9 | All | 2.1.6 |
 | Nonlinear Circuits v2.2.0 | All | 2.0.0-beta3 | 
 | Nullpath v2.0.1 | All | 2.1.6 |
