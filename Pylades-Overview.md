@@ -14,12 +14,11 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 
 1. Install the Pylades module from the [VCVRack library](https://library.vcvrack.com/RSBATechModules/Pylades).
 
-2. Download and open the latest version Pylades TouchOSC preset in [this repository touchosc folder](https://github.com/rjsmith/rsbatech-modules/tree/main/touchosc).  Currently there are two otherwise identical preset variants, depending on what style of control you prefer:
+2. Download and open the latest version Pylades TouchOSC preset in [this repository touchosc folder](https://github.com/rjsmith/rsbatech-modules/tree/main/touchosc):
 
-* ```Pylades-knobs v2.x.x.tosc``` - knobs needing vertical finger movements (easier to move two or more controls at the same time I think)
-* ```Pylades v2.x.x.tosc``` - short-throw horizontal faders needing horizontal finger movements
+* ```Pylades v2.x.x.tosc``` - knobs needing vertical finger movements
 
-3. Add the Pylades module to a VCVRack patch (from the RSBATechModules plugin).
+3. Add the Pylades module to a VCVRack patch (from the RSBATechModules plugin).  Make sure you have an activated "Audio" module in your Rack (otherwise none of the connection and mapping code in Pylades will run). 
 
 4. Open the TouchOSC Connections window "OSC" tab, set up a new UDP connection with:
 
@@ -45,9 +44,19 @@ Separate user guide pages for the module and the TouchOSC preset are linked belo
 
     **OSC Receiver port** = the "Send Port" set in step 4 above.
 
-![Pylades OSC connection](https://github.com/rjsmith/rsbatech-modules/blob/main/images/PyladesOSCSenderReceiver.png?raw=true "Pylades OSC connections")
+7. Click the Pylades OSC Sender and OSC Receiver buttons to enable the connections after making changes - both buttons should light up green.  If this doesn't happen, you can try a few things:
+  
+  - Toggle the buttons off and on
+  - Save the patch, close VCVRack and then re-start it
+  - In the VCVRack log.txt file (in the main VCVRack installation folder), you should see log lines like this when Pylades has established network connections:
+  ```
+[4.175 info src/Pylades.cpp:550 senderPower] Started OSC Sender on port: 8886
+[5.663 info src/Pylades.cpp:538 receiverPower] Started OSC Receiver on port: 8887
+  ```
 
-7. Click the Pylades OSC Sender and OSC Receiver buttons to enable the connections after making changes - both buttons should light up green.
+<img width="359" alt="image" src="https://github.com/user-attachments/assets/d55eb1b3-1c4c-4f9b-96eb-6b1c96b8daec" />
+
+
 
 8. After a few seconds, the Pylades TouchOSC preset should switch to show the current mapped controls, if any, on the Pylades module, else you will see an empty control page.
 
