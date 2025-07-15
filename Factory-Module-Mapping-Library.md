@@ -34,7 +34,7 @@ Module Mappings included in the factory mapping file:
 | NYSTHI v2.4.23 | Wormholizer<br>Simpliciter + Expander | v2.1.4
 | ProkModular v2.0.3 | All | 2.0.0-beta5 |
 | Sanguine Mutants v2.6.6 | All | 2.1.6 |
-| Sapphire v2.5.2 | All | 2.0.0-beta8 |
+| Sapphire v2.6.0 | All | 2.1.9 (incl. Chaops) |
 | Squinktronix v2.2.6 | All | 2.0.0-beta8 |
 | Stochastic Telegraph v2.0.17 | Drifter<br>Fuse<br>Memory<br>Ruminate<br>Fixation<br>Embellish<br>Venn | 2.0.0-beta6 |
 | SurgeXT v2.2.4.0 | All | 2.0.0-beta6 |
@@ -47,6 +47,7 @@ Module Mappings included in the factory mapping file:
 | VCV Pro v2.2.0 | Chorus<br>Compressor<br>Convolver<br>Flanger<br>Phaser<br>Reverb<br> | 2.0.0-beta5 |
 | VCV Recorder v2.0.3 | Recorder | 2.0.0-alpha1 |
 | Venom v2.10.0 | All | 2.1.0 |
+| Venom Oscillations v2.1.8| Sophia's Daughter | 2.1.8 | 
 | Vult Compacts v2.0.13 | All | 2.0.0-beta4 |
 | Vult Modules v2.0.13 | All | 2.0.0-beta4 |
 | Vult Mysteries v2.0.13 | All | 2.0.0-beta4 |
