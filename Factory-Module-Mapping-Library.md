@@ -38,7 +38,7 @@ Module Mappings included in the factory mapping file:
 | Squinktronix v2.2.6 | All | 2.0.0-beta8 |
 | Stochastic Telegraph v2.0.17 | Drifter<br>Fuse<br>Memory<br>Ruminate<br>Fixation<br>Embellish<br>Venn | 2.0.0-beta6 |
 | SurgeXT v2.2.4.0 | All | 2.0.0-beta6 |
-| Synthesis technology Bundle 2 v2.1.0| E352<br>E370 | v2.1.9 |
+| Synthesis Technology Bundle 2 v2.1.0| E352<br>E370 | v2.1.9 |
 | Synthesizers.com v2.0.0 | All | v2.0.0-beta7 |
 | Unfiltered Audio v2.2.1 | All | v2.1.3 |
 | Valley v2.4.5 | All | 2.0.0-beta3 |
