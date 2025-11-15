@@ -15,7 +15,7 @@ Module Mappings included in the factory mapping file:
 | Bogaudio v2.4.45 | All | 2.0.0-beta2 |
 | Cella v2.9.0 | All | v2.1.8 |
 | ChowDSP v2.0.1 | All | 2.0.0-beta3 |
-| CV Funk v2.0.24 | All | 2.1.9 |
+| CV Funk v2.0.30 | All | 2.1.10 |
 | Cytomic v2.0.6 | CF-100 Filter | 2.1.4 |
 | Doepfer v2.0.3 | A-124 VCF5 Wasp Filter | 2.0.0-alpha1 |
 | FLAG Free v2.2.5 | All | 2.0.0-beta3 |
@@ -26,7 +26,7 @@ Module Mappings included in the factory mapping file:
 | Jasmine & Olive Trees v2.0.2 | All | 2.1.4 |
 | Mindmeld v2.4.0 | AuxSpander<br>AuxSpanderJr<br>BassMaster<br>BassMasterJr<br>EqMaster<br>MasterChannel<br>Mixmaster<br>MixMasterJr | 2.0.0-alpha1 |
 | Minimal Friction v2.1.0 | Kanon | 2.0.0-beta3 |
-| Moffenzeef v2.0.3 | All | 2.1.6 |
+| Moffenzeef v2.3.0 | All | 2.1.10 |
 | MUS-X v2.1.1 | All<br>NB: Set the "Mod Matrix" module's "Latch buttons" context option = true | 2.1.8 |
 | NANO Modules v2.3.9 | All | 2.1.6 |
 | Nonlinear Circuits v2.2.0 | All | 2.0.0-beta3 | 
@@ -40,6 +40,7 @@ Module Mappings included in the factory mapping file:
 | SurgeXT v2.2.4.0 | All | 2.0.0-beta6 |
 | Synthesis Technology Bundle 2 v2.1.0| E352<br>E370 | v2.1.9 |
 | Synthesizers.com v2.0.0 | All | v2.0.0-beta7 |
+| TeknoLogical v2.0.2 | All | 2.1.10 |
 | Unfiltered Audio v2.2.1 | All | v2.1.3 |
 | Valley v2.4.5 | All | 2.0.0-beta3 |
 | VCV Core v2.5.2 | Audio 2 | 2.0.0-alpha1 |
@@ -47,8 +48,9 @@ Module Mappings included in the factory mapping file:
 | VCV Free v2.5.2 | All | 2.0.0-alpha1 |
 | VCV Pro v2.2.0 | Chorus<br>Compressor<br>Convolver<br>Flanger<br>Phaser<br>Reverb<br> | 2.0.0-beta5 |
 | VCV Recorder v2.0.3 | Recorder | 2.0.0-alpha1 |
-| Venom v2.10.0 | All | 2.1.0 |
+| Venom v2.13.2 | All | 2.1.10 |
 | Venom Oscillations v2.1.8| Sophia's Daughter | 2.1.9 | 
+| VostokInstruments v2.0.0 | All | 2.1.10 |
 | Vult Compacts v2.0.13 | All | 2.0.0-beta4 |
 | Vult Modules v2.0.13 | All | 2.0.0-beta4 |
 | Vult Mysteries v2.0.13 | All | 2.0.0-beta4 |
