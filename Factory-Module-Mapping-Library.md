@@ -49,7 +49,7 @@ Module Mappings included in the factory mapping file:
 | VCV Pro v2.2.0 | Chorus<br>Compressor<br>Convolver<br>Flanger<br>Phaser<br>Reverb<br> | 2.0.0-beta5 |
 | VCV Recorder v2.0.3 | Recorder | 2.0.0-alpha1 |
 | Venom v2.13.2 | All | 2.1.10 |
-| Venom Oscillations v2.1.8| Sophia's Daughter | 2.1.9 | 
+| Venom Oscillations v2.1.0| Sophia's Daughter<br>Spice factory | 2.1.10 | 
 | VostokInstruments v2.0.0 | All | 2.1.10 |
 | Vult Compacts v2.0.13 | All | 2.0.0-beta4 |
 | Vult Modules v2.0.13 | All | 2.0.0-beta4 |
