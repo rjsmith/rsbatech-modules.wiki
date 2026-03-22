@@ -8,16 +8,18 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 * [Orestes-One module user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide)
 
-* [Electra-One Mk II VCVRack preset user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-Mk-II-VCVRack-Preset-User-Guide)
+* [Electra-One Mk II preset user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-Mk-II-VCVRack-Preset-User-Guide)
+
+* [Electra-One Mini preset user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-Mini-VCVRack-Preset-User-Guide)
 
 > [!WARNING]
-> **10 May 2025** The "VCV Rack 2" preset will ONLY work with firmware **4.0** or above running on an **Electra One MK II** (sorry MK I owners, see [this post](https://community.vcvrack.com/t/beta-rsbatechmodules-plugin-module-remote-control-with-touchosc-or-the-electra-one-midi-controller/23599/4) on the VCVRack forum).
+> **10 May 2025** The "VCV Rack 2" presets will ONLY work with firmware **4.0** or above running on an **Electra One MK II** or an **Electra One Mini** (sorry MK I owners, see [this post](https://community.vcvrack.com/t/beta-rsbatechmodules-plugin-module-remote-control-with-touchosc-or-the-electra-one-midi-controller/23599/4) on the VCVRack forum).
 
 ## Getting Started
 
 1. Install the Orestes-One module from the [VCVRack library](https://library.vcvrack.com/RSBATechModules/OrestesOne)
 
-2. Make sure you running Electra One MK II firmware **v4.0.0** or above.
+2. Make sure you running Electra One MK II or Electra One Mini firmware **v4.0.0** or above.
 
 3. To improve your experience of using the VCVRack preset on Electra One, I recommend to change these device configuration settings (either from the [https://app.electra.one/electra/](app.electra.one/electra/) Configuration tab, or on the device itself ([https://docs.electra.one/userguide/settings.html]("Settings" page)):
 
@@ -27,7 +29,9 @@ Separate user guide pages for the module and the Electra-One preset are linked b
  
       <img width="503" alt="image" src="https://github.com/user-attachments/assets/b56b2462-7361-47b7-9881-5791eca80e20" />
 
-4. Load the ["VCV Rack 2" preset](https://app.electra.one/preset/4rIzUF8a60kXiYsyvlTN) from the Electra-One Preset Library into a free preset slot on your Electra One controller.  Make sure your Electra-One is connected to your computer via USB.
+4. Either:
+  4.1 For the **Electra One Mk II**, Load the ["VCV Rack 2" preset](https://app.electra.one/preset/4rIzUF8a60kXiYsyvlTN) from the Electra-One Preset Library into a free preset slot on your Electra One MK II controller.  Make sure your Electra-One MK II is connected to your computer via USB.
+  4.2 For the **Electra One Mini**, Load the ["VCV Rack 2" preset](https://app.electra.one/preset/82jg4CbCoNzhixeBVXAc) from the Electra-One Preset Library into a free preset slot on your Electra One Mini controller.  Make sure your Electra-One Mini is connected to your computer via USB.
 
 5. Add the Orestes-One module to a VCVRack patch.  It will automatically load a copy of the [factory module mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Factory-Module-Mapping-Library) (the mapped module count in the bottom right-hand corner should be greater than zero!)
 
@@ -40,6 +44,8 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 7. Orestes-One will load and copy its [factory mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide#factory-mapping-library) into the module if the preset does not already have a mapping library selected.  The number label on the bottom right-hand corner shows the number of loaded mapped modules. 
 
 8. The Electra-One "VCV Rack 2" preset should briefly show "Searching for compatible Orestes-One..." on Page 1, then display the current parameter mappings in the Orestes-One module. If there are none, this will just show a page with unmapped controllers.
+
+**(For Electra One MK II Preset):**
 
 9. Press the Electra-One  **[MENU]** button and select Page 12 "Select Module".
 
