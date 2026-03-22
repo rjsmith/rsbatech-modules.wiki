@@ -24,8 +24,24 @@ Each Orestes-One parameter mapping list (for either rack - level, or individual 
 
 When a new mapping is selected, the mapped E1 controls across the eight pages shown the controlled VCVRack parameter label.  Unmapped E1 controls are hidden to tidy the screens up. You can only see the first 15 characters of each control label.
 
-Each control page shows the name of the controlled VCVRack module (or "Rack mapping" for the special Orestes-One rack - level mapping) along the top.  If there are mapped controls on the page to the left or right of the current one, the top row shows "< PREV PAGE" or "NEXT PAGE >".
+Each control page shows the name of the controlled VCVRack module (or "Rack mapping" for the special Orestes-One rack - level mapping) along the top.  If there are mapped controls on the page to the left or right of the current one, the top row shows "< PREV PAGE" and / or "NEXT PAGE >" labels.
 
 Twist the E1 pot for each mapped control you want to change. The E1 Mini display will show the reported VCVRack module parameter value.
 
-The E1 Mini info field on the bottom centered status bar of the display shows the current displayed module's position in the module selection grid (as shown on page 12). So "r=3/6,c=2/8" means the displayed module is on the third row of VCVRack modules (out of 6 rows with mapped modules), and is on the 2nd column on that row.
+Each page has four buttons in the bottom right-hand corner that help you navigate between control pages, and navigate around the VCVRack patch:
+
+| Button | Action |
+| ------ | ------ |
+| PREV MODULE | Loads the mappings for the VCVRack module to the **left** of the current mapped module |
+| NEXT MODULE | Loads the mappings for the VCVRack module to the **right** of the current mapped module |
+| NEXT PAGE | Switches to the next page of mapped controls. If there are no maore mapped control pages, it wraps round to page 1 |
+| APPLY | Remotely set Orestes-One to "Apply" mode - then mouseclick on a pre-mapped module in VCVRack to switch the mapping to it |
+
+## Function Menu
+
+Press the E1 Mini **MENU** button then the **FUNCTIONS** button to see additional preset functions:
+
+| Function | Action |
+| Rack | Switches to the Orestes-One "Rack mapping" |
+| Reset | Resets all E1 Mini controls, ready for mapping a new module (does not send any changes to VCVRack) |
+
