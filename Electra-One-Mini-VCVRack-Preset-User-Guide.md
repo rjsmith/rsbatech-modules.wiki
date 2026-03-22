@@ -44,6 +44,6 @@ Press the E1 Mini **MENU** button then the **FUNCTIONS** button to see additiona
 
 | Function | Action |
 | -------- | ------ |
-| RACK | Switches to the Orestes-One "Rack mapping" |
-| RESET | Resets all E1 Mini controls, ready for mapping a new module (does not send any changes to VCVRack) |
+| RACK MAPPINGS | Switches to the Orestes-One "Rack mapping" |
+| RESET CONTROLS | Resets all E1 Mini controls, ready for mapping a new module (does not send any changes to VCVRack) |
 
