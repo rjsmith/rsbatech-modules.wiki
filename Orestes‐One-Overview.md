@@ -8,7 +8,7 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 * [Orestes-One module user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Orestes%E2%80%90One-Module-User-Guide)
 
-* [Electra-One VCVRack preset user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-VCVRack-Preset-User-Guide)
+* [Electra-One VCVRack preset user guide](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-Mk-II-VCVRack-Preset-User-Guide)
 
 > [!WARNING]
 > **10 May 2025** The "VCV Rack 2" preset will ONLY work with firmware **4.0** or above running on an **Electra One MK II** (sorry MK I owners, see [this post](https://community.vcvrack.com/t/beta-rsbatechmodules-plugin-module-remote-control-with-touchosc-or-the-electra-one-midi-controller/23599/4) on the VCVRack forum).
