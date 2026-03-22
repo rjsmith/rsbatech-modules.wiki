@@ -41,8 +41,9 @@ Each page has four buttons in the bottom right-hand corner that help you navigat
 
 Press the E1 Mini **MENU** button then the **FUNCTIONS** button to see additional preset functions:
 
+
 | Function | Action |
 | -------- | ------ |
-| Rack | Switches to the Orestes-One "Rack mapping" |
-| Reset | Resets all E1 Mini controls, ready for mapping a new module (does not send any changes to VCVRack) |
+| RACK | Switches to the Orestes-One "Rack mapping" |
+| RESET | Resets all E1 Mini controls, ready for mapping a new module (does not send any changes to VCVRack) |
 
