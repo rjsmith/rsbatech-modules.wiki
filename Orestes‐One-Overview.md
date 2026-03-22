@@ -30,8 +30,10 @@ Separate user guide pages for the module and the Electra-One preset are linked b
       <img width="503" alt="image" src="https://github.com/user-attachments/assets/b56b2462-7361-47b7-9881-5791eca80e20" />
 
 4. Either:
-  4.1 For the **Electra One Mk II**, Load the ["VCV Rack 2" preset](https://app.electra.one/preset/4rIzUF8a60kXiYsyvlTN) from the Electra-One Preset Library into a free preset slot on your Electra One MK II controller.  Make sure your Electra-One MK II is connected to your computer via USB.
-  4.2 For the **Electra One Mini**, Load the ["VCV Rack 2" preset](https://app.electra.one/preset/82jg4CbCoNzhixeBVXAc) from the Electra-One Preset Library into a free preset slot on your Electra One Mini controller.  Make sure your Electra-One Mini is connected to your computer via USB.
+
+    4.1. For the **Electra One Mk II**, Load the ["VCV Rack 2" preset](https://app.electra.one/preset/4rIzUF8a60kXiYsyvlTN) from the Electra-One Preset Library into a free preset slot on your Electra One MK II controller.  Make sure your Electra-One MK II is connected to your computer via USB.
+
+    4.2. For the **Electra One Mini**, Load the ["VCV Rack 2" preset](https://app.electra.one/preset/82jg4CbCoNzhixeBVXAc) from the Electra-One Preset Library into a free preset slot on your Electra One Mini controller.  Make sure your Electra-One Mini is connected to your computer via USB.
 
 5. Add the Orestes-One module to a VCVRack patch.  It will automatically load a copy of the [factory module mapping library](https://github.com/rjsmith/rsbatech-modules/wiki/Factory-Module-Mapping-Library) (the mapped module count in the bottom right-hand corner should be greater than zero!)
 
