@@ -35,7 +35,7 @@ Each page has four buttons in the bottom right-hand corner that help you navigat
 | PREV MODULE | Loads the mappings for the VCVRack module to the **left** of the current mapped module |
 | NEXT MODULE | Loads the mappings for the VCVRack module to the **right** of the current mapped module |
 | NEXT PAGE | Switches to the next page of mapped controls. If there are no maore mapped control pages, it wraps round to page 1 |
-| APPLY | Remotely set Orestes-One to "Apply" mode - then mouseclick on a pre-mapped module in VCVRack to switch the mapping to it |
+| APPLY | Hold down the "Apply" button - the cursor will change in VCVRack to a cross - then click on a module in VCVRack to load the mappings for it (if there are any in the loaded mapping library for that module) |
 
 ## Function Menu
 
