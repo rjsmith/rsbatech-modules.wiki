@@ -18,7 +18,7 @@ If versions do not match, the warning turns red and shows "Incompatible Orestes-
 
 ## Pages 1 - 8
 
-![Page 1](https://github.com/rjsmith/rsbatech-modules/blob/main/images/E1VCVRackPresetModule.png?raw=true)
+![Page 1](https://github.com/rjsmith/rsbatech-modules/blob/3860d4c3b0df978014cea7e04b9c0e472cf6e171/images/E1MiniVCVRack.png?raw=true)
 
 Each Orestes-One parameter mapping list (for either rack - level, or individual module) can have up to **64** mapped parameters, spread over the eight pages of 8 controls each on the E1 Mini.
 
