@@ -92,6 +92,28 @@ Designed to let you switch between a single rack patch - level mapping, and indi
 
 Map the PatchMaster controls to up to 216 Electra-One controls in pages 1-6, then save that as the rack-level mapping, using the "****Save rack - level mapping****" context menu option (instead of the per-module "Add module to library" option). The rack-level mapping is saved with the VCV rack patch and Orestes-One presets.  You can now play the patch via Electra-One and the PatchMaster performance controls.  But you can load the mapping for any individual mapped module at any time (e.g. from page 12 of the E1 VCVrack preset), then switch back to the rack-level mapping again.
 
+So the mapping action sequence would be something like:
+
+1. Build your VCVRack patch, add Patchmaster modules and map their knobs, buttons and faders to individual module controls as usual.
+2. Add a Orestes-One (or Pylades) module to your patch, connect to its hardware counterpoint as described elsewhere
+3. Select "**Clear Mappings**" from the Orestes-One/Pylades module's context menu
+4. Now map any of the Patchmaster module's controls to any of the 6 x 8 x 8 controls on your Electra-One / TouchOSC preset
+5. When you are done mapping (or if you just want to save your work so far), select the **Save rack - level mapping** from the Orestes-One/Pylades module's context menu
+6. **DO NOT FORGET THIS STEP!** Now save your .vcv rack patch file (the rack mapping config is stored directly in the .vcv patch file state itself
+7. You can continue to add more mapping then repeat steps 5 & 6.
+
+Then when you want to use the rack mappings later on:
+
+1. Open your .vcv rack patch.
+2. Connect up the Orestes-One / Pylades module to your hardware again
+3. To switch to your rack - level mappings:
+3.1 On Electra-One, use the "Rack" preset menu action
+3.2 On TouchOSC, press the "Rack" button on the top button bar
+3.3 Or just select the "**Apply rack-level mapping**" option in the Orestes-One/Pylades module's context menu
+
+
+
+
 ## Changes to MIDI-CAT features
 
 Unless otherwise stated below, all of the [MIDI-CAT features](https://github.com/stoermelder/vcvrack-packone/blob/v2/docs/MidiCat.md#additional-features) (up to [packOne v2.0.0-beta4](https://github.com/stoermelder/vcvrack-packone/blob/v2/CHANGELOG.md#20beta4) at time of writing this version of the wiki) are supported.
