@@ -90,7 +90,7 @@ mappings" list with a **(A)** after the module name.
 ## Rack - Level Mapping
 Designed to let you switch between a single rack patch - level mapping, and individual module mappings. This works really well for patches that use the [MindMeldModular PatchMaster](https://library.vcvrack.com/MindMeldModular/PatchMaster) to create performance controls.
 
-Map the PatchMaster controls to up to 216 Electra-One controls in pages 1-6, then save that as the rack-level mapping. The rack-level mapping is saved with the VCV rack patch and Orestes-One presets.  You can now play the patch via Electra-One and the PatchMaster performance controls.  But you can load the mapping for any individual mapped module at any time (e.g. from page 12 of the E1 VCVrack preset), then switch back to the rack-level mapping again.
+Map the PatchMaster controls to up to 216 Electra-One controls in pages 1-6, then save that as the rack-level mapping, using the "****Save rack - level mapping****" context menu option (instead of the per-module "Add module to library" option). The rack-level mapping is saved with the VCV rack patch and Orestes-One presets.  You can now play the patch via Electra-One and the PatchMaster performance controls.  But you can load the mapping for any individual mapped module at any time (e.g. from page 12 of the E1 VCVrack preset), then switch back to the rack-level mapping again.
 
 ## Changes to MIDI-CAT features
 
