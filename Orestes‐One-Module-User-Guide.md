@@ -12,6 +12,13 @@ Orestes-One enables two-way remote control of a VCVRack patch using the Electra 
 
 Orestes-One needs two pairs of MIDI connections to an Electra-One device, to a data port and the dedicated E1 CTRL port.  The MIDI setup is saved with the module state in each Rack. You can also create a module preset so you can quickly re-apply it when adding Orestes-One to new racks. 
 
+| Orestes-One MIDI widget | Connect to Electra One MIDI port |
+| ----------------------  | -------------------------------- |
+| e1 data port input.     | Electra Port 1 Channel 1.        |
+| e1 data port output.    | Electra Port 1 Channel 1.        |
+| e1 ctrl port input.     | Electra CTRL Channel 1.          |
+| e1 ctrl port output.    | Electra CTRL Channel 1.          |
+
 ![Orestes-One MIDI Connections](https://github.com/rjsmith/rsbatech-modules/blob/main/images/OrestesOneMIDConnections.png?raw=true "Orestes-One MIDI Connections")
 
 ## Orestes-One Main Context Menu
