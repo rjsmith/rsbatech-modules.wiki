@@ -55,6 +55,13 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 11. Electra-One switches to Page 1. You can now start adjusting any of the first 36 controls which will immediately change the mapped VCVrack module parameter.
 
+**(For Electra One Mini Preset):**
+
+9. Press the "Apply" preset hardware button (the 6th hardware button on the right-hand side). This switches the Orestes-One module to "Apply" mode.
+
+10. Click on a target module in your VCVrack patch you want to control. If the module has an associated mapping in the factory mapping library, Orestes-One will load the mappings for that module and send them to the E1 Mini.
+
+
 ## More Information
 
 See [Pages 1-6](https://github.com/rjsmith/rsbatech-modules/wiki/Electra-One-VCVRack-Preset-User-Guide#pages-1---6) for more details on how to use and navigate around the VCVRack patch. 
