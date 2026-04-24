@@ -57,9 +57,9 @@ Separate user guide pages for the module and the Electra-One preset are linked b
 
 **(For Electra One Mini Preset):**
 
-9. Press the "Apply" preset hardware button (the 6th hardware button on the right-hand side). This switches the Orestes-One module to "Apply" mode.
+9. Press the "PREV MODULE" or "NEXT MODULE" preset hardware buttons (the 3rd and 4th Mini hardware buttons). Orestes-One will switch to the mapping of the prev/next module in your VCVRack patch (starting from the top-left module) that has a mapping in the loaded Orestes-One module mapping library. The mapping will also be sent to the E1 Mini, showing the first 8 controllable parameters for the mapped module.
 
-10. Click on a target module in your VCVrack patch you want to control. If the module has an associated mapping in the factory mapping library, Orestes-One will load the mappings for that module and send them to the E1 Mini.
+10. Press the "Apply" preset hardware button (the 6th hardware button on the right-hand side). This switches the Orestes-One module to "Apply" mode.  Click on a target module in your VCVrack patch you want to control. If the module has an associated mapping in the factory mapping library, Orestes-One will load the mappings for that module and send them to the E1 Mini.
 
 
 ## More Information
